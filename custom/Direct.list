@@ -7,3 +7,14 @@ DOMAIN-SUFFIX,rustdesk.com
 DOMAIN-KEYWORD,77shuku
 DOMAIN-KEYWORD,pokebonk
 DOMAIN-SUFFIX,steamcontent.com
+
+# 用户确认的跨端补充规则
+DOMAIN,cdn.angruo.com
+DOMAIN-SUFFIX,360in.com
+DOMAIN-SUFFIX,chdbits.co
+DOMAIN-SUFFIX,fengkongcloud.com
+DOMAIN-SUFFIX,getpricetag.com
+DOMAIN-SUFFIX,meitustat.com
+DOMAIN-SUFFIX,steamstat.us
+DOMAIN-SUFFIX,zmzfile.com
+DOMAIN-SUFFIX,appstore.com

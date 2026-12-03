@@ -44,6 +44,7 @@ def main():
     findings = []
     paths = public_files()
     patterns = {
+        'private_mitm_certificate': r'^\s*(?:ca-passphrase|ca-p12)\s*=',
         'local_only_nas_subnet': r'\b192\.168\.6\.',
         'private_credential_field': r'^\s*(?:secret|password|uuid|private-key|token|authentication|proxy-providers)\s*:',
         'json_private_field': r'"(?:password|uuid|private_key|private-key|secret|token|authentication|proxy-providers)"\s*:',

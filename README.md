@@ -6,8 +6,8 @@
 
 | 文件 | 原有分配 | 初始条数 |
 | --- | --- | ---: |
-| [Direct.list](custom/Direct.list) | 国内直连 | 8 |
-| [Proxy.list](custom/Proxy.list) | Proxy | 18 |
+| [Direct.list](custom/Direct.list) | 国内直连 | 17 |
+| [Proxy.list](custom/Proxy.list) | Proxy | 39 |
 | [AI.list](custom/AI.list) | AI | 8 |
 | [Google.list](custom/Google.list) | Google | 3 |
 
