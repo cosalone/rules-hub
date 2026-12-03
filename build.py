@@ -232,9 +232,10 @@ def generate():
     for rule in rule_strings:
         condition, policy = split_policy(rule)
         required.add(policy)
+        shadow_policy = 'DIRECT' if policy in ('DIRECT', '国内直连') else ('REJECT' if policy == 'REJECT' else 'PROXY')
         if condition == 'MATCH':
             final = policy
-            shadow_rules.append('FINAL,' + policy)
+            shadow_rules.append('FINAL,' + shadow_policy)
             continue
         node = parse(condition)
         obj = sing(node)
@@ -243,14 +244,20 @@ def generate():
         # no-resolve follows the policy, including top-level RULE-SET references.
         sr = shadow(node)
         if sr.endswith(',no-resolve'):
-            sr = sr.removesuffix(',no-resolve') + ',' + policy + ',no-resolve'
+            sr = sr.removesuffix(',no-resolve') + ',' + shadow_policy + ',no-resolve'
         else:
-            sr += ',' + policy
+            sr += ',' + shadow_policy
         shadow_rules.append(sr)
     provider_yaml = 'rule-providers:\n' + ''.join('  ' + name + ': ' + json.dumps(value, ensure_ascii=False) + '\n' for name, value in providers.items())
     outputs['clash-verge/rules.yaml'] = provider_yaml + 'rules:\n' + ''.join('  - ' + json.dumps(rule, ensure_ascii=False) + '\n' for rule in rule_strings)
     outputs['openclash/custom-providers.yaml'] = 'rule-providers:\n' + ''.join('  ' + name + ': ' + json.dumps(value, ensure_ascii=False) + '\n' for name, value in providers.items() if name.startswith('Custom-'))
-    outputs['shadowrocket/rules.conf'] = '# Complete routing section; keep existing subscriptions and policy groups\n[Rule]\n' + '\n'.join(shadow_rules) + '\n'
+    outputs['shadowrocket/rules.conf'] = '# Routing section: DIRECT / PROXY / REJECT; no policy groups\n[Rule]\n' + '\n'.join(shadow_rules) + '\n'
+    outputs['shadowrocket/full.conf'] = (
+        '# Shared routing; PROXY uses the node selected on the Shadowrocket home screen\n'
+        '# Import this URL as a configuration; remote rule sets are fetched automatically\n'
+        '[General]\n'
+        'dns-server = system\n\n'
+        '[Rule]\n' + '\n'.join(shadow_rules) + '\n')
     outputs['sing-box/route.json'] = json.dumps({'route': {'rule_set': remote, 'rules': route_rules, 'final': final}}, ensure_ascii=False, indent=2) + '\n'
     outputs['required-policies.json'] = json.dumps(sorted(required - {'REJECT', 'DIRECT'}), ensure_ascii=False, indent=2) + '\n'
     outputs['compatibility.json'] = json.dumps({'notes': cautions, 'rules_omitted': 0,

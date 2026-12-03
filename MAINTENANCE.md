@@ -35,3 +35,7 @@ python publish_guard.py
 已固定 CI 使用的 Mihomo 版本及官方发布包 SHA-256；升级转换器时同时更新 workflow 中的版本和校验值。
 
 普通代理自定义文件在原自定义代理位置引用。本地专用连接例外不纳入本仓库或跨端路由。
+
+## 小火箭单节点输出
+
+`shadowrocket/full.conf` 是手机的单链接完整配置，`shadowrocket/rules.conf` 是同内容规则片段。小火箭统一使用内置 DIRECT／PROXY／REJECT，所有原代理策略映射为 PROXY，并使用首页当前节点。`required-policies.json` 中的专用策略名称用于其他客户端，小火箭不需要建立这些分组。

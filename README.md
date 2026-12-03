@@ -36,13 +36,29 @@ https://raw.githubusercontent.com/cosalone/rules-hub/main/custom/Google.list
 
 本机另提供完整的 Clash Verge 配置，保留原订阅供本机导入。原 OpenClash 的 `smart` 扩展在普通 Mihomo 中改用 `url-test`，原策略组名称和分流目标保留；节点选择算法随之改为延迟测试。
 
-## 小火箭 Shadowrocket
+## 小火箭 Shadowrocket：一个链接，无代理分组
 
-使用 [shadowrocket/rules.conf](shadowrocket/rules.conf) 中完整的 `[Rule]` 段替换现有配置的规则段，保留已有订阅和代理分组。规则引用本仓库的四个自定义列表和在线规则转换列表，最终策略仍为原来的“漏网之鱼”。所需策略名称见 [required-policies.json](required-policies.json)；先在小火箭中把这些策略组对应到自己的节点。`国内直连` 策略组应指向内置 DIRECT，其他组沿用原用途。
+手机只需导入这一条**配置链接**：
 
-已将 `NETWORK` 改为小火箭的 `PROTOCOL`，IPv6 地址规则使用小火箭的 `IP-CIDR` 写法，保留 IP 规则的 `no-resolve`。**`SRC-IP-CIDR`、`DOMAIN-REGEX` 和上游中的 `SRC-PORT` 保留原始条件，没有删除或扩大匹配，但需要在实际小火箭版本上确认支持；逻辑规则内嵌远程 RULE-SET 也需要设备确认。** 详细位置见 [compatibility.json](compatibility.json)。当前未执行 iPhone 实机导入及新连接分流测试。
+```text
+https://raw.githubusercontent.com/cosalone/rules-hub/main/shadowrocket/full.conf
+```
 
-规则集更新：配置 → 使用配置／编译配置，或开启配置自动更新。
+操作：小火箭 → 配置 → 右上角 ＋ → 粘贴上述地址 → 下载 → 点击下载的配置 → 使用配置／编译配置。首页全局路由选择“配置”，再在首页选中你要使用的一个节点。
+
+完整配置包含全部分流顺序，并自动拉取四个自定义列表及已有在线规则列表。无需逐个添加规则集，也无需建立 AI、Google 等代理分组。它使用三种内置策略：
+
+- `DIRECT`：直接连接。
+- `PROXY`：通过小火箭首页当前选中的节点。AI、Google、流媒体等原代理策略全部统一为 PROXY。
+- `REJECT`：保留原有拒绝规则。
+
+未匹配的连接由 `FINAL,PROXY` 处理。配置不包含订阅、服务器、账号或密码；沿用首页已有节点。该文件的 `[General]` 使用系统 DNS。规则列表仍按原类型分文件维护，这不会在小火箭中创建代理分组。其他客户端保留原来的专用策略名称。
+
+在小火箭“设置 → 配置”中开启自动后台更新；手动更新可使用配置的“更新配置／使用配置／编译配置”。GitHub 上保存源规则、Actions 成功后，小火箭刷新配置及远程规则资源即可获取新内容。
+
+[shadowrocket/rules.conf](shadowrocket/rules.conf) 是同一套无分组规则的 `[Rule]` 片段，供手动合并使用；日常从上面的 `full.conf` 单链接导入即可。
+
+`NETWORK` 已转换为小火箭的 `PROTOCOL`，IPv6 使用其 `IP-CIDR` 写法，保留 `no-resolve`。域名正则、上游源端口及逻辑内嵌远程 RULE-SET 的具体支持仍需在实际小火箭版本确认，详见 [compatibility.json](compatibility.json)。没有删掉原条件来回避兼容性，尚未执行 iPhone 实机编译或连接测试。
 
 ## sing-box
 

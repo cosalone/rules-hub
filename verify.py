@@ -236,6 +236,43 @@ print('sing-box: '+str(n-1)+' rule sets compiled and full route configuration pa
     print(result.stdout.decode().strip())
 
 
+def verify_shadowrocket(outputs, source_rules):
+    full = outputs['shadowrocket/full.conf']
+    sections = re.findall(r'^\[([^\]]+)\]$', full, re.M)
+    assert sections == ['General', 'Rule'], 'Single-node config must not define proxy groups or nodes'
+    assert 'dns-server = system' in full
+    emitted = build.read_lines(build.ROOT / 'shadowrocket/full.conf')
+    emitted = emitted[emitted.index('[Rule]') + 1:]
+    fragment = outputs['shadowrocket/rules.conf'].split('[Rule]\n', 1)[1].splitlines()
+    assert emitted == fragment
+    assert len(emitted) == len(source_rules), 'Missing routing entries in single-node config'
+    # Compare the emitted predicates back to the original AST, not only policy names.
+    reverse_urls = {}
+    names = json.loads(outputs['manifest.json'])['dataset_rule_counts']
+    for name in names:
+        folder = 'custom' if name.startswith('Custom-') else 'upstream'
+        filename = name.removeprefix('Custom-') if folder == 'custom' else name
+        reverse_urls[f'{build.BASE}/shadowrocket/{folder}/{filename}.list'] = name
+    counts = {'DIRECT': 0, 'PROXY': 0, 'REJECT': 0}
+    for original, actual in zip(source_rules, emitted):
+        original_condition, original_policy = build.split_policy(original)
+        condition, policy = build.split_policy(actual)
+        expected = 'DIRECT' if original_policy in ('国内直连', 'DIRECT') else ('REJECT' if original_policy == 'REJECT' else 'PROXY')
+        assert policy == expected, 'Incorrect single-node policy mapping'
+        counts[policy] += 1
+        if original_condition == 'MATCH':
+            assert condition == 'FINAL'
+            continue
+        for url, name in sorted(reverse_urls.items(), key=lambda item: len(item[0]), reverse=True):
+            condition = condition.replace(url, name)
+        condition = condition.replace('(PROTOCOL,', '(NETWORK,')
+        if condition.startswith('PROTOCOL,'):
+            condition = 'NETWORK,' + condition.removeprefix('PROTOCOL,')
+        assert build.parse(condition) == build.parse(original_condition), 'Shadowrocket predicate changed'
+    assert emitted[-1] == 'FINAL,PROXY'
+    print('Shadowrocket: complete single-node URL config; all predicates preserved; policies ' + json.dumps(counts))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--baseline', type=Path)
@@ -249,6 +286,7 @@ def main():
     datasets = {p['name']: build.provider_lines(p) for p in providers}
     datasets.update({'Custom-' + name: build.read_lines(build.ROOT / 'custom' / (name + '.list')) for name in build.CUSTOM})
     rules = json.loads(build.ROOT.joinpath('routing.json').read_text(encoding='utf-8'))['rules']
+    verify_shadowrocket(outputs, rules)
     references = {name for rule in rules for name in re.findall(r'RULE-SET,([^,()]+)', rule)}
     assert references <= datasets.keys(), 'Missing rule provider'
     for name, lines in datasets.items():
