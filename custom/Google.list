@@ -1,0 +1,4 @@
+# 自定义Google；每行仅填写匹配条件，策略由客户端配置指定
+DOMAIN-SUFFIX,midoki.net
+DOMAIN-SUFFIX,xn--ngstr-lra8j.com
+DOMAIN-SUFFIX,googleapis.cn

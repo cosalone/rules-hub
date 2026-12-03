@@ -1,0 +1,37 @@
+{
+  "notes": [
+    {
+      "client": "Shadowrocket",
+      "ruleset": "CustomDirect",
+      "rule": "SRC-PORT,41641",
+      "status": "原始写法已保留；文档未确认等价支持，需在设备上确认"
+    },
+    {
+      "client": "sing-box",
+      "ruleset": "ClaudeAI",
+      "rule": "IP-ASN,399358,no-resolve",
+      "status": "转换为 RIPE RIS 当前公布的 ASN 前缀快照；与设备 ASN 数据库可能有差异"
+    },
+    {
+      "client": "Shadowrocket",
+      "ruleset": "Custom-Direct",
+      "rule": "DOMAIN-REGEX,^dl-[A-Za-z0-9-]+\\.mypikpak\\.com$",
+      "status": "原始写法已保留；文档未确认等价支持，需在设备上确认"
+    }
+  ],
+  "rules_omitted": 0,
+  "dns_note": "这些是分流配置，不覆盖设备 DNS；sing-box 的域名解析行为应随现有 DNS/resolve 配置做连接测试。",
+  "shadowrocket_logic_note": "逻辑规则内嵌远程 RULE-SET 的写法需在设备确认；已保留原逻辑结构，没有通过删条件来规避。",
+  "source_prefixes": [
+    {
+      "asn": "399358",
+      "source": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS399358",
+      "data_time": "2026-12-03T08:00:00",
+      "prefixes": [
+        "160.79.104.0/23",
+        "2607:6bc0:11::/48",
+        "2607:6bc0::/48"
+      ]
+    }
+  ]
+}

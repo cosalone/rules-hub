@@ -1,0 +1,9 @@
+# 自定义Direct；每行仅填写匹配条件，策略由客户端配置指定
+DOMAIN-KEYWORD,dl-a10b-
+DOMAIN-KEYWORD,dl-z01a-
+DOMAIN-REGEX,^dl-[A-Za-z0-9-]+\.mypikpak\.com$
+DOMAIN-SUFFIX,whomef.com
+DOMAIN-SUFFIX,rustdesk.com
+DOMAIN-KEYWORD,77shuku
+DOMAIN-KEYWORD,pokebonk
+DOMAIN-SUFFIX,steamcontent.com

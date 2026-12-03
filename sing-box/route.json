@@ -1,0 +1,1227 @@
+{
+  "route": {
+    "rule_set": [
+      {
+        "type": "remote",
+        "tag": "CustomDirect",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/CustomDirect.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "PublicTracker",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/PublicTracker.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "HTTPDNS-CN",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/HTTPDNS-CN.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Speedtest",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Speedtest.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Trackers",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Trackers.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Category-DoH",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Category-DoH.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Apple-CN",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Apple-CN.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Private",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Private.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Xunlei",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Xunlei.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Apple",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Apple.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "ClaudeAI",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/ClaudeAI.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "SurgeToolkitAI",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/SurgeToolkitAI.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "GlobalAI",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/GlobalAI.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "AI-CN",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/AI-CN.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "MicrosoftCN",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/MicrosoftCN.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Microsoft",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Microsoft.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "AI",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/AI.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Bing",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Bing.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "MSN",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/MSN.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "SocialMedia",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/SocialMedia.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Crypto",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Crypto.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Communication",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Communication.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Ecommerce",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Ecommerce.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "GoogleFCM",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/GoogleFCM.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Telegram",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Telegram.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Google",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Google.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Reddit",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Reddit.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Tumblr",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Tumblr.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "GitHub",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/GitHub.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Docker",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Docker.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "PayPal",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/PayPal.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Pixiv",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Pixiv.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Meta",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Meta.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Twitter",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Twitter.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Emby",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Emby.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "AppleTV",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/AppleTV.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "PrimeVideo",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/PrimeVideo.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "YouTube",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/YouTube.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Spotify",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Spotify.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "TikTok",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/TikTok.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Netflix",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Netflix.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Disney",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Disney.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Hulu",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Hulu.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "HBO",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/HBO.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "GameDownload",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/GameDownload.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Accelerator",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Accelerator.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "GamesGlobal",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/GamesGlobal.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "GamesCN",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/GamesCN.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "PlayStation",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/PlayStation.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Epic",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Epic.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Origin",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Origin.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Blizzard",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Blizzard.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Nintendo",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Nintendo.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Ubisoft",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Ubisoft.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "GOG",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/GOG.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Steam",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Steam.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Xbox",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Xbox.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "EA",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/EA.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Scholar",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Scholar.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "fakeip-filter",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/fakeip-filter.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Geo-!CN",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Geo-!CN.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "China",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/China.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "DNS-IP",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/DNS-IP.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Trackers-IP",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Trackers-IP.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Telegram-IP",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Telegram-IP.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Facebook-IP",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Facebook-IP.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Apple-IP",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Apple-IP.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Private-IP",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Private-IP.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Netflix-IP",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Netflix-IP.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Twitter-IP",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Twitter-IP.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Google-IP",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/Google-IP.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "China-IP",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/upstream/China-IP.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Custom-Direct",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/custom/Direct.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Custom-Proxy",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/custom/Proxy.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Custom-AI",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/custom/AI.json",
+        "update_interval": "24h"
+      },
+      {
+        "type": "remote",
+        "tag": "Custom-Google",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/sing-box/custom/Google.json",
+        "update_interval": "24h"
+      }
+    ],
+    "rules": [
+      {
+        "type": "logical",
+        "mode": "and",
+        "rules": [
+          {
+            "network": "udp"
+          },
+          {
+            "port": [
+              443
+            ]
+          },
+          {
+            "type": "logical",
+            "mode": "and",
+            "rules": [
+              {
+                "rule_set": [
+                  "China"
+                ]
+              }
+            ],
+            "invert": true
+          },
+          {
+            "type": "logical",
+            "mode": "and",
+            "rules": [
+              {
+                "rule_set": [
+                  "China-IP"
+                ]
+              }
+            ],
+            "invert": true
+          }
+        ],
+        "action": "reject"
+      },
+      {
+        "rule_set": [
+          "DNS-IP"
+        ],
+        "action": "reject"
+      },
+      {
+        "rule_set": [
+          "Category-DoH"
+        ],
+        "action": "reject"
+      },
+      {
+        "rule_set": [
+          "HTTPDNS-CN"
+        ],
+        "action": "reject"
+      },
+      {
+        "rule_set": [
+          "Private"
+        ],
+        "action": "route",
+        "outbound": "国内直连"
+      },
+      {
+        "rule_set": [
+          "Private-IP"
+        ],
+        "action": "route",
+        "outbound": "国内直连"
+      },
+      {
+        "domain": [
+          "access.pikpakdrive.com"
+        ],
+        "action": "reject"
+      },
+      {
+        "domain": [
+          "access.mypikpak.com"
+        ],
+        "action": "reject"
+      },
+      {
+        "domain": [
+          "access.mypikpak.net"
+        ],
+        "action": "reject"
+      },
+      {
+        "domain": [
+          "access.pikpak.me"
+        ],
+        "action": "reject"
+      },
+      {
+        "type": "logical",
+        "mode": "and",
+        "rules": [
+          {
+            "rule_set": [
+              "Custom-Direct"
+            ]
+          },
+          {
+            "type": "logical",
+            "mode": "and",
+            "rules": [
+              {
+                "domain_suffix": [
+                  "steamcontent.com"
+                ]
+              }
+            ],
+            "invert": true
+          }
+        ],
+        "action": "route",
+        "outbound": "国内直连"
+      },
+      {
+        "rule_set": [
+          "Custom-Proxy"
+        ],
+        "action": "route",
+        "outbound": "Proxy"
+      },
+      {
+        "type": "logical",
+        "mode": "and",
+        "rules": [
+          {
+            "rule_set": [
+              "Custom-Google"
+            ]
+          },
+          {
+            "domain_suffix": [
+              "midoki.net"
+            ]
+          }
+        ],
+        "action": "route",
+        "outbound": "Google"
+      },
+      {
+        "type": "logical",
+        "mode": "and",
+        "rules": [
+          {
+            "rule_set": [
+              "Custom-AI"
+            ]
+          },
+          {
+            "domain_suffix": [
+              "withpersona.com"
+            ]
+          }
+        ],
+        "action": "route",
+        "outbound": "AI"
+      },
+      {
+        "rule_set": [
+          "PublicTracker"
+        ],
+        "action": "route",
+        "outbound": "Tracker"
+      },
+      {
+        "rule_set": [
+          "Trackers"
+        ],
+        "action": "route",
+        "outbound": "Tracker"
+      },
+      {
+        "rule_set": [
+          "Xunlei"
+        ],
+        "action": "route",
+        "outbound": "Tracker"
+      },
+      {
+        "rule_set": [
+          "GameDownload"
+        ],
+        "action": "route",
+        "outbound": "国内直连"
+      },
+      {
+        "type": "logical",
+        "mode": "and",
+        "rules": [
+          {
+            "rule_set": [
+              "Custom-Direct"
+            ]
+          },
+          {
+            "domain_suffix": [
+              "steamcontent.com"
+            ]
+          }
+        ],
+        "action": "route",
+        "outbound": "国内直连"
+      },
+      {
+        "rule_set": [
+          "Accelerator"
+        ],
+        "action": "route",
+        "outbound": "国内直连"
+      },
+      {
+        "rule_set": [
+          "Blizzard"
+        ],
+        "action": "route",
+        "outbound": "国内直连"
+      },
+      {
+        "rule_set": [
+          "Ubisoft"
+        ],
+        "action": "route",
+        "outbound": "国内直连"
+      },
+      {
+        "rule_set": [
+          "GamesCN"
+        ],
+        "action": "route",
+        "outbound": "国内直连"
+      },
+      {
+        "rule_set": [
+          "PlayStation"
+        ],
+        "action": "route",
+        "outbound": "ProxyGame"
+      },
+      {
+        "rule_set": [
+          "Nintendo"
+        ],
+        "action": "route",
+        "outbound": "ProxyGame"
+      },
+      {
+        "rule_set": [
+          "Origin"
+        ],
+        "action": "route",
+        "outbound": "ProxyGame"
+      },
+      {
+        "rule_set": [
+          "Steam"
+        ],
+        "action": "route",
+        "outbound": "ProxyGame"
+      },
+      {
+        "rule_set": [
+          "Xbox"
+        ],
+        "action": "route",
+        "outbound": "ProxyGame"
+      },
+      {
+        "rule_set": [
+          "Epic"
+        ],
+        "action": "route",
+        "outbound": "ProxyGame"
+      },
+      {
+        "rule_set": [
+          "GOG"
+        ],
+        "action": "route",
+        "outbound": "ProxyGame"
+      },
+      {
+        "rule_set": [
+          "EA"
+        ],
+        "action": "route",
+        "outbound": "ProxyGame"
+      },
+      {
+        "rule_set": [
+          "GamesGlobal"
+        ],
+        "action": "route",
+        "outbound": "ProxyGame"
+      },
+      {
+        "type": "logical",
+        "mode": "and",
+        "rules": [
+          {
+            "rule_set": [
+              "Custom-AI"
+            ]
+          },
+          {
+            "type": "logical",
+            "mode": "and",
+            "rules": [
+              {
+                "domain_suffix": [
+                  "withpersona.com"
+                ]
+              }
+            ],
+            "invert": true
+          }
+        ],
+        "action": "route",
+        "outbound": "AI"
+      },
+      {
+        "rule_set": [
+          "Bing"
+        ],
+        "action": "route",
+        "outbound": "Bing"
+      },
+      {
+        "rule_set": [
+          "MSN"
+        ],
+        "action": "route",
+        "outbound": "Bing"
+      },
+      {
+        "rule_set": [
+          "Crypto"
+        ],
+        "action": "route",
+        "outbound": "Crypto"
+      },
+      {
+        "rule_set": [
+          "PayPal"
+        ],
+        "action": "route",
+        "outbound": "PayPal"
+      },
+      {
+        "rule_set": [
+          "Emby"
+        ],
+        "action": "route",
+        "outbound": "Emby"
+      },
+      {
+        "rule_set": [
+          "ClaudeAI"
+        ],
+        "action": "route",
+        "outbound": "AI"
+      },
+      {
+        "rule_set": [
+          "SurgeToolkitAI"
+        ],
+        "action": "route",
+        "outbound": "AI"
+      },
+      {
+        "rule_set": [
+          "AI"
+        ],
+        "action": "route",
+        "outbound": "AI"
+      },
+      {
+        "rule_set": [
+          "GlobalAI"
+        ],
+        "action": "route",
+        "outbound": "AI"
+      },
+      {
+        "rule_set": [
+          "TikTok"
+        ],
+        "action": "route",
+        "outbound": "TikTok"
+      },
+      {
+        "rule_set": [
+          "PrimeVideo"
+        ],
+        "action": "route",
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "AppleTV"
+        ],
+        "action": "route",
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "Spotify"
+        ],
+        "action": "route",
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "YouTube"
+        ],
+        "action": "route",
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "Netflix"
+        ],
+        "action": "route",
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "Disney"
+        ],
+        "action": "route",
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "Hulu"
+        ],
+        "action": "route",
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "HBO"
+        ],
+        "action": "route",
+        "outbound": "Streaming"
+      },
+      {
+        "type": "logical",
+        "mode": "and",
+        "rules": [
+          {
+            "rule_set": [
+              "Custom-Google"
+            ]
+          },
+          {
+            "type": "logical",
+            "mode": "and",
+            "rules": [
+              {
+                "domain_suffix": [
+                  "midoki.net"
+                ]
+              }
+            ],
+            "invert": true
+          }
+        ],
+        "action": "route",
+        "outbound": "Google"
+      },
+      {
+        "rule_set": [
+          "GoogleFCM"
+        ],
+        "action": "route",
+        "outbound": "Google"
+      },
+      {
+        "rule_set": [
+          "Google"
+        ],
+        "action": "route",
+        "outbound": "Google"
+      },
+      {
+        "rule_set": [
+          "Speedtest"
+        ],
+        "action": "route",
+        "outbound": "Speedtest"
+      },
+      {
+        "rule_set": [
+          "Telegram"
+        ],
+        "action": "route",
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Twitter"
+        ],
+        "action": "route",
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Docker"
+        ],
+        "action": "route",
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Tumblr"
+        ],
+        "action": "route",
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Reddit"
+        ],
+        "action": "route",
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "GitHub"
+        ],
+        "action": "route",
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Pixiv"
+        ],
+        "action": "route",
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Meta"
+        ],
+        "action": "route",
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Communication"
+        ],
+        "action": "route",
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "SocialMedia"
+        ],
+        "action": "route",
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Ecommerce"
+        ],
+        "action": "route",
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Scholar"
+        ],
+        "action": "route",
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "MicrosoftCN"
+        ],
+        "action": "route",
+        "outbound": "国内直连"
+      },
+      {
+        "rule_set": [
+          "Microsoft"
+        ],
+        "action": "route",
+        "outbound": "Microsoft"
+      },
+      {
+        "rule_set": [
+          "Apple-CN"
+        ],
+        "action": "route",
+        "outbound": "国内直连"
+      },
+      {
+        "rule_set": [
+          "Apple"
+        ],
+        "action": "route",
+        "outbound": "Apple"
+      },
+      {
+        "rule_set": [
+          "Netflix-IP"
+        ],
+        "action": "route",
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "Trackers-IP"
+        ],
+        "action": "route",
+        "outbound": "Tracker"
+      },
+      {
+        "rule_set": [
+          "Facebook-IP"
+        ],
+        "action": "route",
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Telegram-IP"
+        ],
+        "action": "route",
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Twitter-IP"
+        ],
+        "action": "route",
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Google-IP"
+        ],
+        "action": "route",
+        "outbound": "Google"
+      },
+      {
+        "rule_set": [
+          "Apple-IP"
+        ],
+        "action": "route",
+        "outbound": "Apple"
+      },
+      {
+        "rule_set": [
+          "CustomDirect"
+        ],
+        "action": "route",
+        "outbound": "国内直连"
+      },
+      {
+        "rule_set": [
+          "Geo-!CN"
+        ],
+        "action": "route",
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "China"
+        ],
+        "action": "route",
+        "outbound": "国内直连"
+      },
+      {
+        "rule_set": [
+          "China-IP"
+        ],
+        "action": "route",
+        "outbound": "国内直连"
+      }
+    ],
+    "final": "漏网之鱼"
+  }
+}

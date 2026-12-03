@@ -1,0 +1,434 @@
+[
+  {
+    "name": "CustomDirect",
+    "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list",
+    "behavior": "classical",
+    "format": "text"
+  },
+  {
+    "name": "PublicTracker",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-public-tracker.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "HTTPDNS-CN",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-httpdns-cn.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Speedtest",
+    "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/speedtest.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Trackers",
+    "url": "https://github.com/yhlh9982/clash-rules/releases/download/tracker-rules/trackers_domain.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Category-DoH",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-doh.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Apple-CN",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/apple-cn.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Private",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/private.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Xunlei",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/xunlei.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Apple",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/apple.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "ClaudeAI",
+    "url": "https://raw.githubusercontent.com/imetn/SurgeToolkit/main/Rules/claude.list",
+    "behavior": "classical",
+    "format": "text"
+  },
+  {
+    "name": "SurgeToolkitAI",
+    "url": "https://raw.githubusercontent.com/imetn/SurgeToolkit/main/Rules/ai.list",
+    "behavior": "classical",
+    "format": "text"
+  },
+  {
+    "name": "GlobalAI",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ai-!cn.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "AI-CN",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ai-cn.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "MicrosoftCN",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/microsoft@cn.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Microsoft",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/microsoft.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "AI",
+    "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/ai.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Bing",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/bing.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "MSN",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/msn.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "SocialMedia",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-social-media-!cn.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Crypto",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-cryptocurrency.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Communication",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-communication.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Ecommerce",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ecommerce.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "GoogleFCM",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/googlefcm.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Telegram",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/telegram.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Google",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/google.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Reddit",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/reddit.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Tumblr",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/tumblr.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "GitHub",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/github.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Docker",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/docker.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "PayPal",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/paypal.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Pixiv",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/pixiv.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Meta",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/meta.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Twitter",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/x.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Emby",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-emby.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "AppleTV",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-tvplus.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "PrimeVideo",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/primevideo.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "YouTube",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/youtube.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Spotify",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/spotify.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "TikTok",
+    "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/tiktok.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Netflix",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Disney",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Hulu",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/hulu.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "HBO",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/hbo.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "GameDownload",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-game-platforms-download.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Accelerator",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-game-accelerator-cn.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "GamesGlobal",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-games-!cn.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "GamesCN",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-games-cn.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "PlayStation",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/playstation.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Epic",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/epicgames.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Origin",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/origin.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Blizzard",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/blizzard.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Nintendo",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/nintendo.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Ubisoft",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/ubisoft.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "GOG",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/gog.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Steam",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/steam.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Xbox",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/xbox.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "EA",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/ea.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Scholar",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-scholar-!cn.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "fakeip-filter",
+    "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/fakeip-filter.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "Geo-!CN",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/geolocation-!cn.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "China",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/cn.mrs",
+    "behavior": "domain",
+    "format": "mrs"
+  },
+  {
+    "name": "DNS-IP",
+    "url": "https://gcore.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Encrypted_DNS_IP.mrs",
+    "behavior": "ipcidr",
+    "format": "mrs"
+  },
+  {
+    "name": "Trackers-IP",
+    "url": "https://github.com/yhlh9982/clash-rules/releases/download/tracker-rules/trackers_ip.mrs",
+    "behavior": "ipcidr",
+    "format": "mrs"
+  },
+  {
+    "name": "Telegram-IP",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/telegram.mrs",
+    "behavior": "ipcidr",
+    "format": "mrs"
+  },
+  {
+    "name": "Facebook-IP",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/facebook.mrs",
+    "behavior": "ipcidr",
+    "format": "mrs"
+  },
+  {
+    "name": "Apple-IP",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo-lite/geoip/apple.mrs",
+    "behavior": "ipcidr",
+    "format": "mrs"
+  },
+  {
+    "name": "Private-IP",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/private.mrs",
+    "behavior": "ipcidr",
+    "format": "mrs"
+  },
+  {
+    "name": "Netflix-IP",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/netflix.mrs",
+    "behavior": "ipcidr",
+    "format": "mrs"
+  },
+  {
+    "name": "Twitter-IP",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/twitter.mrs",
+    "behavior": "ipcidr",
+    "format": "mrs"
+  },
+  {
+    "name": "Google-IP",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/google.mrs",
+    "behavior": "ipcidr",
+    "format": "mrs"
+  },
+  {
+    "name": "China-IP",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/cn.mrs",
+    "behavior": "ipcidr",
+    "format": "mrs"
+  }
+]

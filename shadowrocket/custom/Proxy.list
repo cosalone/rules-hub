@@ -1,0 +1,19 @@
+# Generated from custom/Proxy.list
+DOMAIN-SUFFIX,fawrypayments.com
+DOMAIN-SUFFIX,push.apple.com
+AND,((PROTOCOL,TCP),(DST-PORT,5223))
+DOMAIN,apps.apple.com
+DOMAIN-SUFFIX,bgp.tools
+DOMAIN-SUFFIX,immortalwrt.org
+DOMAIN-SUFFIX,quay.io
+DOMAIN-KEYWORD,vodafone.com
+DOMAIN-SUFFIX,xn--9kqz23b19z.com
+DOMAIN-SUFFIX,fawry.com
+DOMAIN,cmn-hant.overseas.ncnu.edu.tw
+DOMAIN-SUFFIX,inets.io
+DOMAIN-KEYWORD,ctc
+DOMAIN-SUFFIX,hex-rays.com
+DOMAIN-SUFFIX,noones.com
+DOMAIN-SUFFIX,games2egypt.com
+DOMAIN-KEYWORD,dana
+DOMAIN-SUFFIX,alipay.com

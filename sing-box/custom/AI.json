@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain_suffix": [
+        "withpersona.com",
+        "copilot.microsoft.com",
+        "api.microsoftapp.net",
+        "copilot.azure.com",
+        "openai.azure.com"
+      ],
+      "domain": [
+        "edgeservices.bing.com",
+        "sydney.bing.com",
+        "img.bing.com"
+      ]
+    }
+  ]
+}

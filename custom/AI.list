@@ -1,0 +1,9 @@
+# 自定义AI；每行仅填写匹配条件，策略由客户端配置指定
+DOMAIN-SUFFIX,withpersona.com
+DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN-SUFFIX,api.microsoftapp.net
+DOMAIN-SUFFIX,copilot.azure.com
+DOMAIN-SUFFIX,openai.azure.com
+DOMAIN,edgeservices.bing.com
+DOMAIN,sydney.bing.com
+DOMAIN,img.bing.com

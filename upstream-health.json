@@ -1,0 +1,509 @@
+{
+  "providers": [
+    {
+      "name": "AI",
+      "lines": 254,
+      "bytes": 2745,
+      "sha256": "a49331f5cf01822909cec6c1dbc22f96eacbf7d3148b326e9b21133570d15919",
+      "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/ai.mrs"
+    },
+    {
+      "name": "AI-CN",
+      "lines": 133,
+      "bytes": 1294,
+      "sha256": "dc88f9eebb10054010f26eee1e90dcc773b8d7f191bd6f72918ec9c89fda63da",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ai-cn.mrs"
+    },
+    {
+      "name": "Accelerator",
+      "lines": 45,
+      "bytes": 434,
+      "sha256": "f26845f16fdced86e23a8bab427fdfb582c69a9661dc285f21a90679c72f9ecc",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-game-accelerator-cn.mrs"
+    },
+    {
+      "name": "Apple",
+      "lines": 1670,
+      "bytes": 16519,
+      "sha256": "bd54ab13897ee21d8f980bfa388a1c0d7a01043fda8340756b3e90607b872e4c",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/apple.mrs"
+    },
+    {
+      "name": "Apple-CN",
+      "lines": 165,
+      "bytes": 1338,
+      "sha256": "ec2428b5d5b56b235631305d605b4007bf7532d67fe264391587826b89f0de19",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/apple-cn.mrs"
+    },
+    {
+      "name": "Apple-IP",
+      "lines": 10,
+      "bytes": 131,
+      "sha256": "9c3ac6e550ff760e7af78040ceac1711e4b6173876069926e40a492ad1683cb5",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo-lite/geoip/apple.mrs"
+    },
+    {
+      "name": "AppleTV",
+      "lines": 8,
+      "bytes": 143,
+      "sha256": "8cc9cead8cdbc4eeaa37bdbdd64ae8b61a84e4025bd3c7213bae054574217e49",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-tvplus.mrs"
+    },
+    {
+      "name": "Bing",
+      "lines": 41,
+      "bytes": 564,
+      "sha256": "1aa380872305dd451eed6043324fb282df2fc60b450deed483084cb9eb1f9efe",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/bing.mrs"
+    },
+    {
+      "name": "Blizzard",
+      "lines": 25,
+      "bytes": 381,
+      "sha256": "63df443056944fdd56467166852f99cf4fea9bb98d8107abd2ce9ea9728a78b6",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/blizzard.mrs"
+    },
+    {
+      "name": "Category-DoH",
+      "lines": 127,
+      "bytes": 1214,
+      "sha256": "5aae8958b07207eb29959a627c4e8338552d1b92e7078396b8254898df0840b8",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-doh.mrs"
+    },
+    {
+      "name": "China",
+      "lines": 110177,
+      "bytes": 532882,
+      "sha256": "0b8c7c4d9773471991dd65737fdb16f3bf1baf2512c8b764d4c235318f01b7c6",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/cn.mrs"
+    },
+    {
+      "name": "China-IP",
+      "lines": 9735,
+      "bytes": 38081,
+      "sha256": "16c329b9450dad35130b153aa126bcedd2359abd2f686454f4e154cf61a61778",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/cn.mrs"
+    },
+    {
+      "name": "ClaudeAI",
+      "lines": 18,
+      "bytes": 714,
+      "sha256": "4c87f87d4b335de865b7110666232ded9619e22128222a4fe7ff4bea1079e0e9",
+      "url": "https://raw.githubusercontent.com/imetn/SurgeToolkit/main/Rules/claude.list"
+    },
+    {
+      "name": "Communication",
+      "lines": 160,
+      "bytes": 1645,
+      "sha256": "602abd3a600a13200c8b10957d57fcef2ac7121c87894bfa996383b017d4a390",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-communication.mrs"
+    },
+    {
+      "name": "Crypto",
+      "lines": 241,
+      "bytes": 2338,
+      "sha256": "27ab27ff6589ab0e70bb591141d1f9d05609baff6c9aed148db2189da4c7a562",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-cryptocurrency.mrs"
+    },
+    {
+      "name": "CustomDirect",
+      "lines": 1666,
+      "bytes": 131425,
+      "sha256": "dd33c3118ee5c7c0481870a0fe87adb992c6fdd2a441951d86115eb66de85bbd",
+      "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list"
+    },
+    {
+      "name": "DNS-IP",
+      "lines": 1740,
+      "bytes": 6961,
+      "sha256": "96e40e6a526b47f9c45125dcfcd431ae01e7d6ade74e66a436ee801df58b6699",
+      "url": "https://gcore.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Encrypted_DNS_IP.mrs"
+    },
+    {
+      "name": "Disney",
+      "lines": 224,
+      "bytes": 2508,
+      "sha256": "6c6da49c66ab6f8d0c84a969828315199e258cf5316b91aeb8c6bd9259898577",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.mrs"
+    },
+    {
+      "name": "Docker",
+      "lines": 6,
+      "bytes": 216,
+      "sha256": "39623c359a043ccb14262d40a392c4fda2cc0fd431b92e354a203b18abbdc17e",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/docker.mrs"
+    },
+    {
+      "name": "EA",
+      "lines": 165,
+      "bytes": 1889,
+      "sha256": "18df07e653692e88004107df9aaccaeba3e062193f2dd3dfb876d65d570460a3",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/ea.mrs"
+    },
+    {
+      "name": "Ecommerce",
+      "lines": 1329,
+      "bytes": 11555,
+      "sha256": "cca59c1bbc6797b28a294b426a440f563d2511561eb7f9890b429141aaa7a096",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ecommerce.mrs"
+    },
+    {
+      "name": "Emby",
+      "lines": 83,
+      "bytes": 826,
+      "sha256": "19951a0281b14aad91156709f4233139b9bd8fb380842cbb56094a2ed013ae7a",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-emby.mrs"
+    },
+    {
+      "name": "Epic",
+      "lines": 30,
+      "bytes": 413,
+      "sha256": "87096a7c01ded9ac4cd8639dbd6871663c1df60b534c78cee34cace1e3b7bd3e",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/epicgames.mrs"
+    },
+    {
+      "name": "Facebook-IP",
+      "lines": 122,
+      "bytes": 540,
+      "sha256": "362f8c1937fa325f63a1b7b94d3437c0fba62be1ad53a50505ac67f58c6b6082",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/facebook.mrs"
+    },
+    {
+      "name": "GOG",
+      "lines": 8,
+      "bytes": 190,
+      "sha256": "250ca2ccd343b6551edc9fe1aeaf8d232e90d0ccbaf826dd3a74c96401ccbc13",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/gog.mrs"
+    },
+    {
+      "name": "GameDownload",
+      "lines": 491,
+      "bytes": 1934,
+      "sha256": "c319bbd273546703afc40419e622d08a77caaa1fc3a6c69ee88c303c1056193c",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-game-platforms-download.mrs"
+    },
+    {
+      "name": "GamesCN",
+      "lines": 197,
+      "bytes": 1568,
+      "sha256": "8d00047ee6d7f668d80902e3ff4de4d0968b76faf909eaf3f47e9fa3326fcedc",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-games-cn.mrs"
+    },
+    {
+      "name": "GamesGlobal",
+      "lines": 884,
+      "bytes": 8898,
+      "sha256": "510cf1044229304db8ccc0d0447232496d024016fb2707a4d1a08e644d8ed676",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-games-!cn.mrs"
+    },
+    {
+      "name": "Geo-!CN",
+      "lines": 27246,
+      "bytes": 198783,
+      "sha256": "a7c3ae2bdde676595248fcfa852ba734e3dc55a9a841a48496b144d61c7ed44e",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/geolocation-!cn.mrs"
+    },
+    {
+      "name": "GitHub",
+      "lines": 66,
+      "bytes": 890,
+      "sha256": "a15bd2cdd84db2ebcdca1ae3041265f90172445ebd6c07a6eb3118e5929e5fac",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/github.mrs"
+    },
+    {
+      "name": "GlobalAI",
+      "lines": 223,
+      "bytes": 2408,
+      "sha256": "2e0efd812916c5d64dd9df3d3d6b73498d8300bb2189fec48f7f147eb88fc93f",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ai-!cn.mrs"
+    },
+    {
+      "name": "Google",
+      "lines": 1053,
+      "bytes": 8984,
+      "sha256": "17f6b7046ff13ddf0ef3174deba102b1a1decc50c0d4fa1ef306da11d9756848",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/google.mrs"
+    },
+    {
+      "name": "Google-IP",
+      "lines": 6915,
+      "bytes": 7715,
+      "sha256": "042d0455cf31008cc5b12684ecc4cde092c3f6ef7bbf2e3868dfff7d3040c7b5",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/google.mrs"
+    },
+    {
+      "name": "GoogleFCM",
+      "lines": 12,
+      "bytes": 133,
+      "sha256": "7196a82539722cdaa8454f821a8ac903b9df89d6f25009667f0ffa083b006cd9",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/googlefcm.mrs"
+    },
+    {
+      "name": "HBO",
+      "lines": 65,
+      "bytes": 691,
+      "sha256": "accfdd7d91b4bda6b3e98cc5f31187ef6dd66e09da41db4c0fedcc525bba43ed",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/hbo.mrs"
+    },
+    {
+      "name": "HTTPDNS-CN",
+      "lines": 50,
+      "bytes": 765,
+      "sha256": "4ce7ba2a10b460b26e2da04f1380d276f0020bee33c5736ee1ce711dad60a614",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-httpdns-cn.mrs"
+    },
+    {
+      "name": "Hulu",
+      "lines": 48,
+      "bytes": 501,
+      "sha256": "d4c66c0524a125295da0d99eca728622bd9d649f07086b4dd9e84a75458fa58a",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/hulu.mrs"
+    },
+    {
+      "name": "MSN",
+      "lines": 21,
+      "bytes": 324,
+      "sha256": "1fb066f8f2575850245c39165b3e6c8d7afafc6633f011c983e591bdc54bd9f6",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/msn.mrs"
+    },
+    {
+      "name": "Meta",
+      "lines": 557,
+      "bytes": 4987,
+      "sha256": "b31f078d30d488cb746296dce1e218c714861b831eccb9c315f703adbdc2a561",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/meta.mrs"
+    },
+    {
+      "name": "Microsoft",
+      "lines": 758,
+      "bytes": 8131,
+      "sha256": "06cff380c68739a6702a2e8f63cc97821291a3817fc8a1f580dedd7dbd884ab5",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/microsoft.mrs"
+    },
+    {
+      "name": "MicrosoftCN",
+      "lines": 189,
+      "bytes": 1983,
+      "sha256": "ba61438136448454859e2eda5e1c0500a2415e6f794c4b0cdc35d2353b0bc009",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/microsoft@cn.mrs"
+    },
+    {
+      "name": "Netflix",
+      "lines": 24,
+      "bytes": 295,
+      "sha256": "daecea060b67af1c82fe9624e7a164f59d16be6ee4d61257526e0be0e9a5b57c",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.mrs"
+    },
+    {
+      "name": "Netflix-IP",
+      "lines": 122,
+      "bytes": 364,
+      "sha256": "3fba174fdae1efe489d9b489126fa48e8a340f6d1f96b1478afad0c43781c14a",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/netflix.mrs"
+    },
+    {
+      "name": "Nintendo",
+      "lines": 124,
+      "bytes": 1544,
+      "sha256": "78cc64c14c73ec8ad06b0ad932bad620bf4d658dc136d6b7dd5f13069495efba",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/nintendo.mrs"
+    },
+    {
+      "name": "Origin",
+      "lines": 9,
+      "bytes": 186,
+      "sha256": "bf7ec7ec2fef992bfb4005db2956ede591d650319c4863b9f8b6d1ecf593434e",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/origin.mrs"
+    },
+    {
+      "name": "PayPal",
+      "lines": 245,
+      "bytes": 2660,
+      "sha256": "280ee39cc3a7ce846b01818d0f2d07d847c19d70af23459de4c04fb6c89bf908",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/paypal.mrs"
+    },
+    {
+      "name": "Pixiv",
+      "lines": 11,
+      "bytes": 174,
+      "sha256": "8c6ade811d7d5db1fccfd367f168fae502964b8959da492924c5d025602ed693",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/pixiv.mrs"
+    },
+    {
+      "name": "PlayStation",
+      "lines": 5,
+      "bytes": 144,
+      "sha256": "f8fe8b6a4cc5db5d97271bd30d7f771020ac88c7b9e8ce74e5cd262a09173833",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/playstation.mrs"
+    },
+    {
+      "name": "PrimeVideo",
+      "lines": 24,
+      "bytes": 414,
+      "sha256": "5b0759f92293b658595302ce84a79269e3dd23b5baecb7e3b0e06230b72a0789",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/primevideo.mrs"
+    },
+    {
+      "name": "Private",
+      "lines": 132,
+      "bytes": 781,
+      "sha256": "df452ab1bfb572f366f00001fa4525f16f137dc670aed2c60af0100dc397d3ec",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/private.mrs"
+    },
+    {
+      "name": "Private-IP",
+      "lines": 28,
+      "bytes": 236,
+      "sha256": "65027bee3076ec49024935c0eb9e4b85a447687db384d4b8d2763b6c2566ec1f",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/private.mrs"
+    },
+    {
+      "name": "PublicTracker",
+      "lines": 262,
+      "bytes": 3055,
+      "sha256": "7910fa5faa6e258b8c2ceabd56d4a1a0397bf75cecfd41517c28d817cd689dd3",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-public-tracker.mrs"
+    },
+    {
+      "name": "Reddit",
+      "lines": 12,
+      "bytes": 206,
+      "sha256": "3c7c686ade3088c4781d8bee262c61603618db5b2be4e3e63607b591db7b4ebc",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/reddit.mrs"
+    },
+    {
+      "name": "Scholar",
+      "lines": 466,
+      "bytes": 4825,
+      "sha256": "e3e92cf8edf363032eb3a0ae06ce6c82539457acb884969c8205cfd75dc2ce01",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-scholar-!cn.mrs"
+    },
+    {
+      "name": "SocialMedia",
+      "lines": 627,
+      "bytes": 5732,
+      "sha256": "15391fcc889380e301da6aebc08972a675d9336f06e839f654ed5de98f4ed096",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-social-media-!cn.mrs"
+    },
+    {
+      "name": "Speedtest",
+      "lines": 9642,
+      "bytes": 88176,
+      "sha256": "c136b52e3f525cae733098357c3630d9d4968cb4813f9fffae0f58861b498715",
+      "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/speedtest.mrs"
+    },
+    {
+      "name": "Spotify",
+      "lines": 28,
+      "bytes": 429,
+      "sha256": "a13485a346bf4add7f8d3859453b11c9a03f34e1bf047c991f13dbe57c2a7e3f",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/spotify.mrs"
+    },
+    {
+      "name": "Steam",
+      "lines": 61,
+      "bytes": 889,
+      "sha256": "edfe30eb85f9e6b2b480b0a251bf4f72ace6a1b0d63aff584cb8f69698c7ee48",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/steam.mrs"
+    },
+    {
+      "name": "SurgeToolkitAI",
+      "lines": 94,
+      "bytes": 4139,
+      "sha256": "9b06d703ed4d9cfee935f40a6e8d10cf30d2c424e412328c3fbe0d919302bf8b",
+      "url": "https://raw.githubusercontent.com/imetn/SurgeToolkit/main/Rules/ai.list"
+    },
+    {
+      "name": "Telegram",
+      "lines": 21,
+      "bytes": 274,
+      "sha256": "ffa4d1d3e8649965e529c1c570d8add75a0d6f70aa8503ece8add841ce48c0e7",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/telegram.mrs"
+    },
+    {
+      "name": "Telegram-IP",
+      "lines": 12,
+      "bytes": 145,
+      "sha256": "d121af95b9aeca3d8c29b2112d5e6685b2a6716383df8ae31b5fbb3408c527b3",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/telegram.mrs"
+    },
+    {
+      "name": "TikTok",
+      "lines": 123,
+      "bytes": 1528,
+      "sha256": "20652e56fd50f3dc17b8d4c27a441b761964eac70034c9e44e6fd32c33f800bf",
+      "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/tiktok.mrs"
+    },
+    {
+      "name": "Trackers",
+      "lines": 1382,
+      "bytes": 14081,
+      "sha256": "d51bfe353eab0d2cb841ea20ff5d291f0d2232d65cc2c5fc661a57ddfba2fb8f",
+      "url": "https://github.com/yhlh9982/clash-rules/releases/download/tracker-rules/trackers_domain.mrs"
+    },
+    {
+      "name": "Trackers-IP",
+      "lines": 1081,
+      "bytes": 3124,
+      "sha256": "488637ab22dccfd2332e76b33c1fdd5b5bfced475c31e2184905648b483199f1",
+      "url": "https://github.com/yhlh9982/clash-rules/releases/download/tracker-rules/trackers_ip.mrs"
+    },
+    {
+      "name": "Tumblr",
+      "lines": 1,
+      "bytes": 53,
+      "sha256": "2b58b4a8875c0fffcf6d3e4c0ad0d750013fbdae575669a15c3c8a2fd02bcbe2",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/tumblr.mrs"
+    },
+    {
+      "name": "Twitter",
+      "lines": 28,
+      "bytes": 360,
+      "sha256": "5a7aa8621b30aeebbb7a412fa28241afa36155d3d0b8c9522962d44ac91558ba",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/x.mrs"
+    },
+    {
+      "name": "Twitter-IP",
+      "lines": 20,
+      "bytes": 198,
+      "sha256": "16727d291489484dc0044f0b3b1e4195f82b9d529580b94d7ec1ed3354008bb4",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/twitter.mrs"
+    },
+    {
+      "name": "Ubisoft",
+      "lines": 31,
+      "bytes": 309,
+      "sha256": "cb79176931f8caa165a1d78cb477eecbb3f30233a00b8c5fdea59f3b2db143ce",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/ubisoft.mrs"
+    },
+    {
+      "name": "Xbox",
+      "lines": 42,
+      "bytes": 524,
+      "sha256": "1899ac10ed1d3751a01be95e06159ca2acf1a7e4486e1bb59e9f1f4abe1fb454",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/xbox.mrs"
+    },
+    {
+      "name": "Xunlei",
+      "lines": 13,
+      "bytes": 169,
+      "sha256": "30843b085ff1df19b060c9b495c1fe8f49c646b2b002cec6586c370082f3a6ef",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/xunlei.mrs"
+    },
+    {
+      "name": "YouTube",
+      "lines": 178,
+      "bytes": 1366,
+      "sha256": "e212b2ce9f39b30f4e2ab57da9ed0937673606bc56bb46e5d55ad7dd9af00aef",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/youtube.mrs"
+    },
+    {
+      "name": "fakeip-filter",
+      "lines": 557,
+      "bytes": 5062,
+      "sha256": "21febacc3b70a7de5cf7bbb945157eab7c7500421e59baa3982c3f9ba9bdfa31",
+      "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/fakeip-filter.mrs"
+    }
+  ],
+  "errors": []
+}

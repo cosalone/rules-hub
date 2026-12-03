@@ -1,0 +1,57 @@
+name: Update all client rule sets
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'custom/**'
+      - 'upstream.json'
+      - 'routing.json'
+      - '*.py'
+      - '.github/workflows/update.yml'
+  schedule:
+    - cron: '20 19 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rule-publication-main
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Prepare pinned Mihomo converter
+        env:
+          MIHOMO_URL: https://github.com/MetaCubeX/mihomo/releases/download/v1.19.33/mihomo-linux-amd64-v1.19.33.gz
+          MIHOMO_SHA256: 132f6f3edf9a65e62f04853aed3358472e0b2b7666daa8419edfa2ddf5bb6323
+        run: |
+          curl --fail --location --retry 3 "$MIHOMO_URL" -o "$RUNNER_TEMP/mihomo.gz"
+          printf '%s  %s\n' "$MIHOMO_SHA256" "$RUNNER_TEMP/mihomo.gz" | sha256sum --check
+          gzip -dc "$RUNNER_TEMP/mihomo.gz" > "$RUNNER_TEMP/mihomo"
+          chmod +x "$RUNNER_TEMP/mihomo"
+      - name: Download, convert, validate and audit
+        run: |
+          python fetch_upstream.py --mihomo "$RUNNER_TEMP/mihomo" --refresh
+          python build.py --fetch-asn
+          python build.py --check
+          python verify.py --mihomo "$RUNNER_TEMP/mihomo"
+          python publish_guard.py
+      - name: Publish generated rule files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add mihomo sing-box shadowrocket clash-verge openclash manifest.json upstream-health.json required-policies.json compatibility.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update generated rules from custom files and upstream sources'
+            git push origin HEAD:main
+          fi

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain_keyword": [
+        "dl-a10b-",
+        "dl-z01a-",
+        "77shuku",
+        "pokebonk"
+      ],
+      "domain_regex": [
+        "^dl-[A-Za-z0-9-]+\\.mypikpak\\.com$"
+      ],
+      "domain_suffix": [
+        "whomef.com",
+        "rustdesk.com",
+        "steamcontent.com"
+      ]
+    }
+  ]
+}

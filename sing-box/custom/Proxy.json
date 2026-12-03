@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain_suffix": [
+        "fawrypayments.com",
+        "push.apple.com",
+        "bgp.tools",
+        "immortalwrt.org",
+        "quay.io",
+        "xn--9kqz23b19z.com",
+        "fawry.com",
+        "inets.io",
+        "hex-rays.com",
+        "noones.com",
+        "games2egypt.com",
+        "alipay.com"
+      ],
+      "domain": [
+        "apps.apple.com",
+        "cmn-hant.overseas.ncnu.edu.tw"
+      ],
+      "domain_keyword": [
+        "vodafone.com",
+        "ctc",
+        "dana"
+      ]
+    },
+    {
+      "type": "logical",
+      "mode": "and",
+      "rules": [
+        {
+          "network": "tcp"
+        },
+        {
+          "port": [
+            5223
+          ]
+        }
+      ]
+    }
+  ]
+}

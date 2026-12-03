@@ -1,0 +1,161 @@
+rule-providers:
+  CustomDirect: {"type": "http", "behavior": "classical", "format": "text", "interval": 86400, "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list", "path": "./ruleset/rules-hub/CustomDirect.list"}
+  PublicTracker: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-public-tracker.mrs", "path": "./ruleset/rules-hub/PublicTracker.mrs"}
+  HTTPDNS-CN: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-httpdns-cn.mrs", "path": "./ruleset/rules-hub/HTTPDNS-CN.mrs"}
+  Speedtest: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/speedtest.mrs", "path": "./ruleset/rules-hub/Speedtest.mrs"}
+  Trackers: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/yhlh9982/clash-rules/releases/download/tracker-rules/trackers_domain.mrs", "path": "./ruleset/rules-hub/Trackers.mrs"}
+  Category-DoH: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-doh.mrs", "path": "./ruleset/rules-hub/Category-DoH.mrs"}
+  Apple-CN: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/apple-cn.mrs", "path": "./ruleset/rules-hub/Apple-CN.mrs"}
+  Private: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/private.mrs", "path": "./ruleset/rules-hub/Private.mrs"}
+  Xunlei: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/xunlei.mrs", "path": "./ruleset/rules-hub/Xunlei.mrs"}
+  Apple: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/apple.mrs", "path": "./ruleset/rules-hub/Apple.mrs"}
+  ClaudeAI: {"type": "http", "behavior": "classical", "format": "text", "interval": 86400, "url": "https://raw.githubusercontent.com/imetn/SurgeToolkit/main/Rules/claude.list", "path": "./ruleset/rules-hub/ClaudeAI.list"}
+  SurgeToolkitAI: {"type": "http", "behavior": "classical", "format": "text", "interval": 86400, "url": "https://raw.githubusercontent.com/imetn/SurgeToolkit/main/Rules/ai.list", "path": "./ruleset/rules-hub/SurgeToolkitAI.list"}
+  GlobalAI: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ai-!cn.mrs", "path": "./ruleset/rules-hub/GlobalAI.mrs"}
+  AI-CN: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ai-cn.mrs", "path": "./ruleset/rules-hub/AI-CN.mrs"}
+  MicrosoftCN: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/microsoft@cn.mrs", "path": "./ruleset/rules-hub/MicrosoftCN.mrs"}
+  Microsoft: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/microsoft.mrs", "path": "./ruleset/rules-hub/Microsoft.mrs"}
+  AI: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/ai.mrs", "path": "./ruleset/rules-hub/AI.mrs"}
+  Bing: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/bing.mrs", "path": "./ruleset/rules-hub/Bing.mrs"}
+  MSN: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/msn.mrs", "path": "./ruleset/rules-hub/MSN.mrs"}
+  SocialMedia: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-social-media-!cn.mrs", "path": "./ruleset/rules-hub/SocialMedia.mrs"}
+  Crypto: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-cryptocurrency.mrs", "path": "./ruleset/rules-hub/Crypto.mrs"}
+  Communication: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-communication.mrs", "path": "./ruleset/rules-hub/Communication.mrs"}
+  Ecommerce: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ecommerce.mrs", "path": "./ruleset/rules-hub/Ecommerce.mrs"}
+  GoogleFCM: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/googlefcm.mrs", "path": "./ruleset/rules-hub/GoogleFCM.mrs"}
+  Telegram: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/telegram.mrs", "path": "./ruleset/rules-hub/Telegram.mrs"}
+  Google: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/google.mrs", "path": "./ruleset/rules-hub/Google.mrs"}
+  Reddit: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/reddit.mrs", "path": "./ruleset/rules-hub/Reddit.mrs"}
+  Tumblr: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/tumblr.mrs", "path": "./ruleset/rules-hub/Tumblr.mrs"}
+  GitHub: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/github.mrs", "path": "./ruleset/rules-hub/GitHub.mrs"}
+  Docker: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/docker.mrs", "path": "./ruleset/rules-hub/Docker.mrs"}
+  PayPal: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/paypal.mrs", "path": "./ruleset/rules-hub/PayPal.mrs"}
+  Pixiv: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/pixiv.mrs", "path": "./ruleset/rules-hub/Pixiv.mrs"}
+  Meta: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/meta.mrs", "path": "./ruleset/rules-hub/Meta.mrs"}
+  Twitter: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/x.mrs", "path": "./ruleset/rules-hub/Twitter.mrs"}
+  Emby: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-emby.mrs", "path": "./ruleset/rules-hub/Emby.mrs"}
+  AppleTV: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-tvplus.mrs", "path": "./ruleset/rules-hub/AppleTV.mrs"}
+  PrimeVideo: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/primevideo.mrs", "path": "./ruleset/rules-hub/PrimeVideo.mrs"}
+  YouTube: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/youtube.mrs", "path": "./ruleset/rules-hub/YouTube.mrs"}
+  Spotify: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/spotify.mrs", "path": "./ruleset/rules-hub/Spotify.mrs"}
+  TikTok: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/tiktok.mrs", "path": "./ruleset/rules-hub/TikTok.mrs"}
+  Netflix: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.mrs", "path": "./ruleset/rules-hub/Netflix.mrs"}
+  Disney: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.mrs", "path": "./ruleset/rules-hub/Disney.mrs"}
+  Hulu: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/hulu.mrs", "path": "./ruleset/rules-hub/Hulu.mrs"}
+  HBO: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/hbo.mrs", "path": "./ruleset/rules-hub/HBO.mrs"}
+  GameDownload: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-game-platforms-download.mrs", "path": "./ruleset/rules-hub/GameDownload.mrs"}
+  Accelerator: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-game-accelerator-cn.mrs", "path": "./ruleset/rules-hub/Accelerator.mrs"}
+  GamesGlobal: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-games-!cn.mrs", "path": "./ruleset/rules-hub/GamesGlobal.mrs"}
+  GamesCN: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-games-cn.mrs", "path": "./ruleset/rules-hub/GamesCN.mrs"}
+  PlayStation: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/playstation.mrs", "path": "./ruleset/rules-hub/PlayStation.mrs"}
+  Epic: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/epicgames.mrs", "path": "./ruleset/rules-hub/Epic.mrs"}
+  Origin: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/origin.mrs", "path": "./ruleset/rules-hub/Origin.mrs"}
+  Blizzard: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/blizzard.mrs", "path": "./ruleset/rules-hub/Blizzard.mrs"}
+  Nintendo: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/nintendo.mrs", "path": "./ruleset/rules-hub/Nintendo.mrs"}
+  Ubisoft: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/ubisoft.mrs", "path": "./ruleset/rules-hub/Ubisoft.mrs"}
+  GOG: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/gog.mrs", "path": "./ruleset/rules-hub/GOG.mrs"}
+  Steam: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/steam.mrs", "path": "./ruleset/rules-hub/Steam.mrs"}
+  Xbox: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/xbox.mrs", "path": "./ruleset/rules-hub/Xbox.mrs"}
+  EA: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/ea.mrs", "path": "./ruleset/rules-hub/EA.mrs"}
+  Scholar: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-scholar-!cn.mrs", "path": "./ruleset/rules-hub/Scholar.mrs"}
+  fakeip-filter: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/fakeip-filter.mrs", "path": "./ruleset/rules-hub/fakeip-filter.mrs"}
+  Geo-!CN: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/geolocation-!cn.mrs", "path": "./ruleset/rules-hub/Geo-!CN.mrs"}
+  China: {"type": "http", "behavior": "domain", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/cn.mrs", "path": "./ruleset/rules-hub/China.mrs"}
+  DNS-IP: {"type": "http", "behavior": "ipcidr", "format": "mrs", "interval": 86400, "url": "https://gcore.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Encrypted_DNS_IP.mrs", "path": "./ruleset/rules-hub/DNS-IP.mrs"}
+  Trackers-IP: {"type": "http", "behavior": "ipcidr", "format": "mrs", "interval": 86400, "url": "https://github.com/yhlh9982/clash-rules/releases/download/tracker-rules/trackers_ip.mrs", "path": "./ruleset/rules-hub/Trackers-IP.mrs"}
+  Telegram-IP: {"type": "http", "behavior": "ipcidr", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/telegram.mrs", "path": "./ruleset/rules-hub/Telegram-IP.mrs"}
+  Facebook-IP: {"type": "http", "behavior": "ipcidr", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/facebook.mrs", "path": "./ruleset/rules-hub/Facebook-IP.mrs"}
+  Apple-IP: {"type": "http", "behavior": "ipcidr", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo-lite/geoip/apple.mrs", "path": "./ruleset/rules-hub/Apple-IP.mrs"}
+  Private-IP: {"type": "http", "behavior": "ipcidr", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/private.mrs", "path": "./ruleset/rules-hub/Private-IP.mrs"}
+  Netflix-IP: {"type": "http", "behavior": "ipcidr", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/netflix.mrs", "path": "./ruleset/rules-hub/Netflix-IP.mrs"}
+  Twitter-IP: {"type": "http", "behavior": "ipcidr", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/twitter.mrs", "path": "./ruleset/rules-hub/Twitter-IP.mrs"}
+  Google-IP: {"type": "http", "behavior": "ipcidr", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/google.mrs", "path": "./ruleset/rules-hub/Google-IP.mrs"}
+  China-IP: {"type": "http", "behavior": "ipcidr", "format": "mrs", "interval": 86400, "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/cn.mrs", "path": "./ruleset/rules-hub/China-IP.mrs"}
+  Custom-Direct: {"type": "http", "behavior": "classical", "format": "text", "interval": 86400, "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/custom/Direct.list", "path": "./ruleset/rules-hub/Custom-Direct.list"}
+  Custom-Proxy: {"type": "http", "behavior": "classical", "format": "text", "interval": 86400, "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/custom/Proxy.list", "path": "./ruleset/rules-hub/Custom-Proxy.list"}
+  Custom-AI: {"type": "http", "behavior": "classical", "format": "text", "interval": 86400, "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/custom/AI.list", "path": "./ruleset/rules-hub/Custom-AI.list"}
+  Custom-Google: {"type": "http", "behavior": "classical", "format": "text", "interval": 86400, "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/custom/Google.list", "path": "./ruleset/rules-hub/Custom-Google.list"}
+rules:
+  - "AND,((NETWORK,UDP),(DST-PORT,443),(NOT,((RULE-SET,China))),(NOT,((RULE-SET,China-IP,no-resolve)))),REJECT"
+  - "RULE-SET,DNS-IP,REJECT,no-resolve"
+  - "RULE-SET,Category-DoH,REJECT"
+  - "RULE-SET,HTTPDNS-CN,REJECT"
+  - "RULE-SET,Private,国内直连"
+  - "RULE-SET,Private-IP,国内直连,no-resolve"
+  - "DOMAIN,access.pikpakdrive.com,REJECT"
+  - "DOMAIN,access.mypikpak.com,REJECT"
+  - "DOMAIN,access.mypikpak.net,REJECT"
+  - "DOMAIN,access.pikpak.me,REJECT"
+  - "AND,((RULE-SET,Custom-Direct),(NOT,((DOMAIN-SUFFIX,steamcontent.com)))),国内直连"
+  - "RULE-SET,Custom-Proxy,Proxy"
+  - "AND,((RULE-SET,Custom-Google),(DOMAIN-SUFFIX,midoki.net)),Google"
+  - "AND,((RULE-SET,Custom-AI),(DOMAIN-SUFFIX,withpersona.com)),AI"
+  - "RULE-SET,PublicTracker,Tracker"
+  - "RULE-SET,Trackers,Tracker"
+  - "RULE-SET,Xunlei,Tracker"
+  - "RULE-SET,GameDownload,国内直连"
+  - "AND,((RULE-SET,Custom-Direct),(DOMAIN-SUFFIX,steamcontent.com)),国内直连"
+  - "RULE-SET,Accelerator,国内直连"
+  - "RULE-SET,Blizzard,国内直连"
+  - "RULE-SET,Ubisoft,国内直连"
+  - "RULE-SET,GamesCN,国内直连"
+  - "RULE-SET,PlayStation,ProxyGame"
+  - "RULE-SET,Nintendo,ProxyGame"
+  - "RULE-SET,Origin,ProxyGame"
+  - "RULE-SET,Steam,ProxyGame"
+  - "RULE-SET,Xbox,ProxyGame"
+  - "RULE-SET,Epic,ProxyGame"
+  - "RULE-SET,GOG,ProxyGame"
+  - "RULE-SET,EA,ProxyGame"
+  - "RULE-SET,GamesGlobal,ProxyGame"
+  - "AND,((RULE-SET,Custom-AI),(NOT,((DOMAIN-SUFFIX,withpersona.com)))),AI"
+  - "RULE-SET,Bing,Bing"
+  - "RULE-SET,MSN,Bing"
+  - "RULE-SET,Crypto,Crypto"
+  - "RULE-SET,PayPal,PayPal"
+  - "RULE-SET,Emby,Emby"
+  - "RULE-SET,ClaudeAI,AI"
+  - "RULE-SET,SurgeToolkitAI,AI"
+  - "RULE-SET,AI,AI"
+  - "RULE-SET,GlobalAI,AI"
+  - "RULE-SET,TikTok,TikTok"
+  - "RULE-SET,PrimeVideo,Streaming"
+  - "RULE-SET,AppleTV,Streaming"
+  - "RULE-SET,Spotify,Streaming"
+  - "RULE-SET,YouTube,Streaming"
+  - "RULE-SET,Netflix,Streaming"
+  - "RULE-SET,Disney,Streaming"
+  - "RULE-SET,Hulu,Streaming"
+  - "RULE-SET,HBO,Streaming"
+  - "AND,((RULE-SET,Custom-Google),(NOT,((DOMAIN-SUFFIX,midoki.net)))),Google"
+  - "RULE-SET,GoogleFCM,Google"
+  - "RULE-SET,Google,Google"
+  - "RULE-SET,Speedtest,Speedtest"
+  - "RULE-SET,Telegram,Proxy"
+  - "RULE-SET,Twitter,Proxy"
+  - "RULE-SET,Docker,Proxy"
+  - "RULE-SET,Tumblr,Proxy"
+  - "RULE-SET,Reddit,Proxy"
+  - "RULE-SET,GitHub,Proxy"
+  - "RULE-SET,Pixiv,Proxy"
+  - "RULE-SET,Meta,Proxy"
+  - "RULE-SET,Communication,Proxy"
+  - "RULE-SET,SocialMedia,Proxy"
+  - "RULE-SET,Ecommerce,Proxy"
+  - "RULE-SET,Scholar,Proxy"
+  - "RULE-SET,MicrosoftCN,国内直连"
+  - "RULE-SET,Microsoft,Microsoft"
+  - "RULE-SET,Apple-CN,国内直连"
+  - "RULE-SET,Apple,Apple"
+  - "RULE-SET,Netflix-IP,Streaming,no-resolve"
+  - "RULE-SET,Trackers-IP,Tracker,no-resolve"
+  - "RULE-SET,Facebook-IP,Proxy,no-resolve"
+  - "RULE-SET,Telegram-IP,Proxy,no-resolve"
+  - "RULE-SET,Twitter-IP,Proxy,no-resolve"
+  - "RULE-SET,Google-IP,Google,no-resolve"
+  - "RULE-SET,Apple-IP,Apple,no-resolve"
+  - "RULE-SET,CustomDirect,国内直连"
+  - "RULE-SET,Geo-!CN,Proxy"
+  - "RULE-SET,China,国内直连"
+  - "RULE-SET,China-IP,国内直连,no-resolve"
+  - "MATCH,漏网之鱼"

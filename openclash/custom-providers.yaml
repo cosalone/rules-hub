@@ -1,0 +1,5 @@
+rule-providers:
+  Custom-Direct: {"type": "http", "behavior": "classical", "format": "text", "interval": 86400, "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/custom/Direct.list", "path": "./ruleset/rules-hub/Custom-Direct.list"}
+  Custom-Proxy: {"type": "http", "behavior": "classical", "format": "text", "interval": 86400, "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/custom/Proxy.list", "path": "./ruleset/rules-hub/Custom-Proxy.list"}
+  Custom-AI: {"type": "http", "behavior": "classical", "format": "text", "interval": 86400, "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/custom/AI.list", "path": "./ruleset/rules-hub/Custom-AI.list"}
+  Custom-Google: {"type": "http", "behavior": "classical", "format": "text", "interval": 86400, "url": "https://raw.githubusercontent.com/cosalone/rules-hub/main/custom/Google.list", "path": "./ruleset/rules-hub/Custom-Google.list"}
