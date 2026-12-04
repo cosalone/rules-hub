@@ -79,9 +79,9 @@
     },
     {
       "name": "China-IP",
-      "lines": 9735,
-      "bytes": 38081,
-      "sha256": "16c329b9450dad35130b153aa126bcedd2359abd2f686454f4e154cf61a61778",
+      "lines": 5402,
+      "bytes": 24653,
+      "sha256": "dc397cd816482fc2e294f8e882dcb7865518adab537f16ffd3a3057ce7ef3604",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/cn.mrs"
     },
     {
@@ -107,16 +107,16 @@
     },
     {
       "name": "CustomDirect",
-      "lines": 1666,
-      "bytes": 131425,
-      "sha256": "dd33c3118ee5c7c0481870a0fe87adb992c6fdd2a441951d86115eb66de85bbd",
+      "lines": 1671,
+      "bytes": 131809,
+      "sha256": "1226cc45925bef7b1abcb2a6282a1ffc1a8173c48403f7235cd5e36e8a1fbb43",
       "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list"
     },
     {
       "name": "DNS-IP",
-      "lines": 1740,
-      "bytes": 6961,
-      "sha256": "96e40e6a526b47f9c45125dcfcd431ae01e7d6ade74e66a436ee801df58b6699",
+      "lines": 1745,
+      "bytes": 6970,
+      "sha256": "12549d24e89736943dfaf068892606a67313b4ed4a82f51d0def53fd1a205ede",
       "url": "https://gcore.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Encrypted_DNS_IP.mrs"
     },
     {
@@ -163,9 +163,9 @@
     },
     {
       "name": "Facebook-IP",
-      "lines": 122,
+      "lines": 124,
       "bytes": 540,
-      "sha256": "362f8c1937fa325f63a1b7b94d3437c0fba62be1ad53a50505ac67f58c6b6082",
+      "sha256": "1334f316d457ef05279d95be1f5ba571142bf982bb53a55de10d286a8b199c0a",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/facebook.mrs"
     },
     {
@@ -198,9 +198,9 @@
     },
     {
       "name": "Geo-!CN",
-      "lines": 27246,
-      "bytes": 198783,
-      "sha256": "a7c3ae2bdde676595248fcfa852ba734e3dc55a9a841a48496b144d61c7ed44e",
+      "lines": 27249,
+      "bytes": 198684,
+      "sha256": "2ae7434dbee5417703a910d982fabb875bbca0847cee13fbd31cc48fe85f0151",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/geolocation-!cn.mrs"
     },
     {
@@ -226,9 +226,9 @@
     },
     {
       "name": "Google-IP",
-      "lines": 6915,
-      "bytes": 7715,
-      "sha256": "042d0455cf31008cc5b12684ecc4cde092c3f6ef7bbf2e3868dfff7d3040c7b5",
+      "lines": 6788,
+      "bytes": 7670,
+      "sha256": "44f1ba6ef45a5c044c0133e957ba9e2d92f649831ca5f52fee49e6fc1a1770f0",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/google.mrs"
     },
     {
