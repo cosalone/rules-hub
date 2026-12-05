@@ -107,9 +107,9 @@
     },
     {
       "name": "CustomDirect",
-      "lines": 1671,
-      "bytes": 131809,
-      "sha256": "1226cc45925bef7b1abcb2a6282a1ffc1a8173c48403f7235cd5e36e8a1fbb43",
+      "lines": 1672,
+      "bytes": 131890,
+      "sha256": "f99a2a1446e42f5c0543e3af9db81a4f9830d3f18022ac230521f3b63f9ae6c5",
       "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list"
     },
     {
@@ -198,9 +198,9 @@
     },
     {
       "name": "Geo-!CN",
-      "lines": 27249,
-      "bytes": 198684,
-      "sha256": "2ae7434dbee5417703a910d982fabb875bbca0847cee13fbd31cc48fe85f0151",
+      "lines": 27252,
+      "bytes": 198733,
+      "sha256": "6460506fa1d5f7a197f34ee5478d3a53f2f81f29d159d417b5befd4945dcb8eb",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/geolocation-!cn.mrs"
     },
     {
