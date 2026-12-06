@@ -2,9 +2,9 @@
   "providers": [
     {
       "name": "AI",
-      "lines": 254,
-      "bytes": 2745,
-      "sha256": "a49331f5cf01822909cec6c1dbc22f96eacbf7d3148b326e9b21133570d15919",
+      "lines": 258,
+      "bytes": 2791,
+      "sha256": "70567117b4f6cbf0779bd53a384c89034865ecf69a8f27099899eb0f37f131a9",
       "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/ai.mrs"
     },
     {
@@ -100,23 +100,23 @@
     },
     {
       "name": "Crypto",
-      "lines": 241,
-      "bytes": 2338,
-      "sha256": "27ab27ff6589ab0e70bb591141d1f9d05609baff6c9aed148db2189da4c7a562",
+      "lines": 247,
+      "bytes": 2432,
+      "sha256": "25bc6f467711293ef03c64f7ba9e70fd46adf215f7b4827a01545b736f67b01e",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-cryptocurrency.mrs"
     },
     {
       "name": "CustomDirect",
-      "lines": 1672,
-      "bytes": 131890,
-      "sha256": "f99a2a1446e42f5c0543e3af9db81a4f9830d3f18022ac230521f3b63f9ae6c5",
+      "lines": 1680,
+      "bytes": 132552,
+      "sha256": "6f52852fbbaf5029ba901378bc5c1f69a389040898b0bdda49fa6568a0c313ef",
       "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list"
     },
     {
       "name": "DNS-IP",
       "lines": 1745,
-      "bytes": 6970,
-      "sha256": "12549d24e89736943dfaf068892606a67313b4ed4a82f51d0def53fd1a205ede",
+      "bytes": 6969,
+      "sha256": "8ef0514bd56ae2667351a8f24f859653282273cdf880c661614936cb0289847d",
       "url": "https://gcore.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Encrypted_DNS_IP.mrs"
     },
     {
@@ -198,9 +198,9 @@
     },
     {
       "name": "Geo-!CN",
-      "lines": 27252,
-      "bytes": 198733,
-      "sha256": "6460506fa1d5f7a197f34ee5478d3a53f2f81f29d159d417b5befd4945dcb8eb",
+      "lines": 27254,
+      "bytes": 198801,
+      "sha256": "264662d4ba1e17647219f315d8c9bf920171657233057fea4c4cd418589dec70",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/geolocation-!cn.mrs"
     },
     {
@@ -212,9 +212,9 @@
     },
     {
       "name": "GlobalAI",
-      "lines": 223,
-      "bytes": 2408,
-      "sha256": "2e0efd812916c5d64dd9df3d3d6b73498d8300bb2189fec48f7f147eb88fc93f",
+      "lines": 227,
+      "bytes": 2451,
+      "sha256": "fb7a760e7a3ab1c43b7023904bcce613c896678ddbef87b7c9933ab0268c56e1",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ai-!cn.mrs"
     },
     {
@@ -387,9 +387,9 @@
     },
     {
       "name": "Speedtest",
-      "lines": 9642,
-      "bytes": 88176,
-      "sha256": "c136b52e3f525cae733098357c3630d9d4968cb4813f9fffae0f58861b498715",
+      "lines": 9649,
+      "bytes": 88215,
+      "sha256": "4d5eaf38d422a2bb20ccd8d617f4722d071ea0c5b5fd98fff0dee064afc74db0",
       "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/speedtest.mrs"
     },
     {
@@ -436,16 +436,16 @@
     },
     {
       "name": "Trackers",
-      "lines": 1382,
-      "bytes": 14081,
-      "sha256": "d51bfe353eab0d2cb841ea20ff5d291f0d2232d65cc2c5fc661a57ddfba2fb8f",
+      "lines": 1383,
+      "bytes": 14076,
+      "sha256": "df7c0854351a1326eebca4ebce3c6506e6e88074414ca99842413d92b33b1cda",
       "url": "https://github.com/yhlh9982/clash-rules/releases/download/tracker-rules/trackers_domain.mrs"
     },
     {
       "name": "Trackers-IP",
-      "lines": 1081,
-      "bytes": 3124,
-      "sha256": "488637ab22dccfd2332e76b33c1fdd5b5bfced475c31e2184905648b483199f1",
+      "lines": 1082,
+      "bytes": 3125,
+      "sha256": "1b5ab67e5ca6f4d74455dc5bb784eaee4120dc070e53b8143499317e6f24cf3a",
       "url": "https://github.com/yhlh9982/clash-rules/releases/download/tracker-rules/trackers_ip.mrs"
     },
     {
