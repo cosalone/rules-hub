@@ -107,16 +107,16 @@
     },
     {
       "name": "CustomDirect",
-      "lines": 1680,
-      "bytes": 132552,
-      "sha256": "6f52852fbbaf5029ba901378bc5c1f69a389040898b0bdda49fa6568a0c313ef",
+      "lines": 1685,
+      "bytes": 132975,
+      "sha256": "a2e3f209c0934e462d050d2eefc25f86bc83a3c1693a2e512963d21fb6ae5083",
       "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list"
     },
     {
       "name": "DNS-IP",
-      "lines": 1745,
-      "bytes": 6969,
-      "sha256": "8ef0514bd56ae2667351a8f24f859653282273cdf880c661614936cb0289847d",
+      "lines": 1740,
+      "bytes": 6964,
+      "sha256": "1e0c614f078f8cae318b1e0b8e3d630e596f159d542c051966efbac3b92076e2",
       "url": "https://gcore.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Encrypted_DNS_IP.mrs"
     },
     {
@@ -198,9 +198,9 @@
     },
     {
       "name": "Geo-!CN",
-      "lines": 27254,
-      "bytes": 198801,
-      "sha256": "264662d4ba1e17647219f315d8c9bf920171657233057fea4c4cd418589dec70",
+      "lines": 27260,
+      "bytes": 198807,
+      "sha256": "4dfc5a4026dc7319c9fd74f60a95d8028454ef0651dda4455868210195f157b4",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/geolocation-!cn.mrs"
     },
     {
@@ -387,9 +387,9 @@
     },
     {
       "name": "Speedtest",
-      "lines": 9649,
-      "bytes": 88215,
-      "sha256": "4d5eaf38d422a2bb20ccd8d617f4722d071ea0c5b5fd98fff0dee064afc74db0",
+      "lines": 9652,
+      "bytes": 88235,
+      "sha256": "f58a110bbcde7441f72c2cdcd83971ba443e7480a31f9d6f8cb83e2ab6107ffa",
       "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/speedtest.mrs"
     },
     {
@@ -436,16 +436,16 @@
     },
     {
       "name": "Trackers",
-      "lines": 1383,
-      "bytes": 14076,
-      "sha256": "df7c0854351a1326eebca4ebce3c6506e6e88074414ca99842413d92b33b1cda",
+      "lines": 1385,
+      "bytes": 14063,
+      "sha256": "d51339e3243027be150d87f54dc7017bb6d5c454347d901728bcfee29749e70e",
       "url": "https://github.com/yhlh9982/clash-rules/releases/download/tracker-rules/trackers_domain.mrs"
     },
     {
       "name": "Trackers-IP",
-      "lines": 1082,
-      "bytes": 3125,
-      "sha256": "1b5ab67e5ca6f4d74455dc5bb784eaee4120dc070e53b8143499317e6f24cf3a",
+      "lines": 1083,
+      "bytes": 3127,
+      "sha256": "7357d92c1e14e64624cd01679a29e9dc746cd8a8132db2edfb52baa32f409ff8",
       "url": "https://github.com/yhlh9982/clash-rules/releases/download/tracker-rules/trackers_ip.mrs"
     },
     {
