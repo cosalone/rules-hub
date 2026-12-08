@@ -107,16 +107,16 @@
     },
     {
       "name": "CustomDirect",
-      "lines": 1685,
-      "bytes": 132975,
-      "sha256": "a2e3f209c0934e462d050d2eefc25f86bc83a3c1693a2e512963d21fb6ae5083",
+      "lines": 1693,
+      "bytes": 133635,
+      "sha256": "9b40f15aea5fee4e603f5c6e2964ea7d57745febd01d7d47f7883e28ced75e3e",
       "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list"
     },
     {
       "name": "DNS-IP",
-      "lines": 1740,
-      "bytes": 6964,
-      "sha256": "1e0c614f078f8cae318b1e0b8e3d630e596f159d542c051966efbac3b92076e2",
+      "lines": 1739,
+      "bytes": 6954,
+      "sha256": "95aba074ceeba9374ac0a64ea9c472b6671ada5759f9b79d5c8d7486409ea630",
       "url": "https://gcore.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Encrypted_DNS_IP.mrs"
     },
     {
@@ -443,9 +443,9 @@
     },
     {
       "name": "Trackers-IP",
-      "lines": 1083,
-      "bytes": 3127,
-      "sha256": "7357d92c1e14e64624cd01679a29e9dc746cd8a8132db2edfb52baa32f409ff8",
+      "lines": 1084,
+      "bytes": 3129,
+      "sha256": "bce2d4ac3693f4cc9672ce4f6a7a40571cdb4256bb7cb6eb57f52a27f105ecdf",
       "url": "https://github.com/yhlh9982/clash-rules/releases/download/tracker-rules/trackers_ip.mrs"
     },
     {
