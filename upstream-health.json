@@ -107,16 +107,16 @@
     },
     {
       "name": "CustomDirect",
-      "lines": 1693,
-      "bytes": 133635,
-      "sha256": "9b40f15aea5fee4e603f5c6e2964ea7d57745febd01d7d47f7883e28ced75e3e",
+      "lines": 1696,
+      "bytes": 133872,
+      "sha256": "900ed01a52228dae98ba7111ef315de971fb49fb5a33ba47f578cb163f80f900",
       "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list"
     },
     {
       "name": "DNS-IP",
-      "lines": 1739,
-      "bytes": 6954,
-      "sha256": "95aba074ceeba9374ac0a64ea9c472b6671ada5759f9b79d5c8d7486409ea630",
+      "lines": 1735,
+      "bytes": 6932,
+      "sha256": "6e5f1d51fd32667b0d27c7e59d4f773358946edad34d828618ab67968489d4f7",
       "url": "https://gcore.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Encrypted_DNS_IP.mrs"
     },
     {
@@ -387,9 +387,9 @@
     },
     {
       "name": "Speedtest",
-      "lines": 9652,
-      "bytes": 88235,
-      "sha256": "f58a110bbcde7441f72c2cdcd83971ba443e7480a31f9d6f8cb83e2ab6107ffa",
+      "lines": 9655,
+      "bytes": 88281,
+      "sha256": "bbb27d336ff26ffb52687c3866d8d80298b7ecd68f96a184c45c862bbec5153e",
       "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/speedtest.mrs"
     },
     {
