@@ -2,16 +2,16 @@
   "providers": [
     {
       "name": "AI",
-      "lines": 258,
-      "bytes": 2791,
-      "sha256": "70567117b4f6cbf0779bd53a384c89034865ecf69a8f27099899eb0f37f131a9",
+      "lines": 260,
+      "bytes": 2787,
+      "sha256": "f3acef093cda84a2bc12b7f9801852e6d2f77746145fdd3da28761f1e7c025c7",
       "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/ai.mrs"
     },
     {
       "name": "AI-CN",
-      "lines": 133,
-      "bytes": 1294,
-      "sha256": "dc88f9eebb10054010f26eee1e90dcc773b8d7f191bd6f72918ec9c89fda63da",
+      "lines": 131,
+      "bytes": 1277,
+      "sha256": "8705109e210801de543bfb7d5aa9e99b0a60453d65cc270ce9dfd54fa60aba4b",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ai-cn.mrs"
     },
     {
@@ -79,9 +79,9 @@
     },
     {
       "name": "China-IP",
-      "lines": 5402,
-      "bytes": 24653,
-      "sha256": "dc397cd816482fc2e294f8e882dcb7865518adab537f16ffd3a3057ce7ef3604",
+      "lines": 5424,
+      "bytes": 24825,
+      "sha256": "f4c2b73e2dc0b278aec117fa6a40047d5a3816b6d5e7d63e7ebcfa6a501fcb27",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/cn.mrs"
     },
     {
@@ -107,16 +107,16 @@
     },
     {
       "name": "CustomDirect",
-      "lines": 1702,
-      "bytes": 134347,
-      "sha256": "321b1fe23351ac2735ff12778a14f973792fad7261470a8e82a39c255cf62434",
+      "lines": 1705,
+      "bytes": 134584,
+      "sha256": "10fff185ae7dc577a36e5fc6db9269e612f30b7e1fc6aab6c509cef4f5f51c76",
       "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list"
     },
     {
       "name": "DNS-IP",
-      "lines": 1731,
-      "bytes": 6931,
-      "sha256": "cfb5c8524265b60d1c2ac455877fabfcc17a4b235b33bfa6225e17383175e710",
+      "lines": 1725,
+      "bytes": 6913,
+      "sha256": "f53dbfa7adaffed93e5b11dd79fb8a1b4338d210149d4e07987ae2101019c629",
       "url": "https://gcore.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Encrypted_DNS_IP.mrs"
     },
     {
@@ -163,9 +163,9 @@
     },
     {
       "name": "Facebook-IP",
-      "lines": 124,
+      "lines": 123,
       "bytes": 540,
-      "sha256": "1334f316d457ef05279d95be1f5ba571142bf982bb53a55de10d286a8b199c0a",
+      "sha256": "fa655d918ad612237015b76a260b12d203bedd27923b6f9ac32e29324747d1e3",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/facebook.mrs"
     },
     {
@@ -198,9 +198,9 @@
     },
     {
       "name": "Geo-!CN",
-      "lines": 27260,
-      "bytes": 198807,
-      "sha256": "4dfc5a4026dc7319c9fd74f60a95d8028454ef0651dda4455868210195f157b4",
+      "lines": 27259,
+      "bytes": 198780,
+      "sha256": "ecc32410da4eabaa12e5993df84ddcd5d1c90e85e5e68152ea810e2462be3351",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/geolocation-!cn.mrs"
     },
     {
@@ -212,9 +212,9 @@
     },
     {
       "name": "GlobalAI",
-      "lines": 227,
-      "bytes": 2451,
-      "sha256": "fb7a760e7a3ab1c43b7023904bcce613c896678ddbef87b7c9933ab0268c56e1",
+      "lines": 229,
+      "bytes": 2465,
+      "sha256": "d4fe8dce795268f21ebb3ff901e954bfb70184c76f1d582238c813d4df118a5c",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ai-!cn.mrs"
     },
     {
@@ -226,9 +226,9 @@
     },
     {
       "name": "Google-IP",
-      "lines": 6788,
-      "bytes": 7670,
-      "sha256": "44f1ba6ef45a5c044c0133e957ba9e2d92f649831ca5f52fee49e6fc1a1770f0",
+      "lines": 6681,
+      "bytes": 7722,
+      "sha256": "8b9d473cc5e96cc3b42caf011189ba29e905c1cb583ca6cf0bf2336f97f214a7",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/google.mrs"
     },
     {
@@ -387,9 +387,9 @@
     },
     {
       "name": "Speedtest",
-      "lines": 9673,
-      "bytes": 88293,
-      "sha256": "7275f073c1e13155f41fb78a70f86a9d6df32c827fdc03a29b4cf5812ffcc0a7",
+      "lines": 9682,
+      "bytes": 88364,
+      "sha256": "53f9ea46e0ce0562be74597dfd56117ef8858831cf04cd3bb967597d098a939d",
       "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/speedtest.mrs"
     },
     {
