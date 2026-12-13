@@ -2,9 +2,9 @@
   "providers": [
     {
       "name": "AI",
-      "lines": 260,
-      "bytes": 2787,
-      "sha256": "f3acef093cda84a2bc12b7f9801852e6d2f77746145fdd3da28761f1e7c025c7",
+      "lines": 268,
+      "bytes": 2901,
+      "sha256": "d0e235c0b0bf367b5c986e5bddbc6c5234e2392e8ece34a79df64c1cc8775ee3",
       "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/ai.mrs"
     },
     {
@@ -79,9 +79,9 @@
     },
     {
       "name": "China-IP",
-      "lines": 5424,
-      "bytes": 24825,
-      "sha256": "f4c2b73e2dc0b278aec117fa6a40047d5a3816b6d5e7d63e7ebcfa6a501fcb27",
+      "lines": 5431,
+      "bytes": 24832,
+      "sha256": "fd433638fa52f50a68faa91e2899899f51c02cf31bb300a4720e976e2873147d",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/cn.mrs"
     },
     {
@@ -107,16 +107,16 @@
     },
     {
       "name": "CustomDirect",
-      "lines": 1709,
-      "bytes": 134909,
-      "sha256": "9dbfe87cd2dc4acd5228fd1fc1b10058516d6efdcaa27ad595be0ba4551b7c25",
+      "lines": 1738,
+      "bytes": 137196,
+      "sha256": "504df0dd5bb04dca56fe0c67f9843b6c5a4788fc466b6c3c70c350399d0b5f08",
       "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list"
     },
     {
       "name": "DNS-IP",
-      "lines": 1725,
-      "bytes": 6908,
-      "sha256": "f7b7e3f6753a1a0c68f1e51de84faebf7e07177cd6864400112d514af6909b3d",
+      "lines": 1727,
+      "bytes": 6922,
+      "sha256": "beae4a213ff1047b627fcb8067f596c1b1dc59cde0aba1bd7bda5f0eabf1c60d",
       "url": "https://gcore.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Encrypted_DNS_IP.mrs"
     },
     {
@@ -212,16 +212,16 @@
     },
     {
       "name": "GlobalAI",
-      "lines": 229,
-      "bytes": 2465,
-      "sha256": "d4fe8dce795268f21ebb3ff901e954bfb70184c76f1d582238c813d4df118a5c",
+      "lines": 237,
+      "bytes": 2547,
+      "sha256": "4ee34a3315d46839cc6df595f3ad82abb14295553addb61c1f27ba9e4d017e71",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ai-!cn.mrs"
     },
     {
       "name": "Google",
-      "lines": 1053,
-      "bytes": 8984,
-      "sha256": "17f6b7046ff13ddf0ef3174deba102b1a1decc50c0d4fa1ef306da11d9756848",
+      "lines": 1059,
+      "bytes": 9039,
+      "sha256": "5a600f026a41162269afa851e92d9c034af980abc78bb49beada16718a359f97",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/google.mrs"
     },
     {
@@ -387,9 +387,9 @@
     },
     {
       "name": "Speedtest",
-      "lines": 9684,
-      "bytes": 88367,
-      "sha256": "f83f39528699e66b5437d86d1589c1c3d9bed66b61758f0f206e88f80ff12c6c",
+      "lines": 9685,
+      "bytes": 88407,
+      "sha256": "318cf7940ea65f16177b0eb63271ba37aa772b334054b0072c57918955e860b2",
       "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/speedtest.mrs"
     },
     {
