@@ -107,16 +107,16 @@
     },
     {
       "name": "CustomDirect",
-      "lines": 1743,
-      "bytes": 137592,
-      "sha256": "3d210c1691285d377fb47e3dca569717adbc1d184c14917560688169d8bfd4fe",
+      "lines": 1746,
+      "bytes": 137834,
+      "sha256": "e222c9fcfc8e0a597968024be931d049c882dd051f284f9af9bbe3c6b8e150ef",
       "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list"
     },
     {
       "name": "DNS-IP",
-      "lines": 1724,
-      "bytes": 6901,
-      "sha256": "4bf7dc1ef9817c53ab89a5296365d3f79cb30f5d620aaadb6b828561999c48ad",
+      "lines": 1722,
+      "bytes": 6895,
+      "sha256": "31d13fb1b700410dd2dd309381c2000b0ded99f7bd3bbb629e1373bf6f0fb878",
       "url": "https://gcore.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Encrypted_DNS_IP.mrs"
     },
     {
