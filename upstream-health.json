@@ -2,9 +2,9 @@
   "providers": [
     {
       "name": "AI",
-      "lines": 269,
-      "bytes": 2902,
-      "sha256": "8e55723be558384767872f31d2817a51ae63f1f1f4d3e4f79fe5e0036d041e66",
+      "lines": 271,
+      "bytes": 2915,
+      "sha256": "122a8d41f343ae0b9054b7a5988481c42176d9b64f2f6a9c5aab5d0051aaa606",
       "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/ai.mrs"
     },
     {
@@ -79,9 +79,9 @@
     },
     {
       "name": "China-IP",
-      "lines": 5431,
-      "bytes": 24832,
-      "sha256": "fd433638fa52f50a68faa91e2899899f51c02cf31bb300a4720e976e2873147d",
+      "lines": 5427,
+      "bytes": 24712,
+      "sha256": "aa4ca144d92cb78fe57d5dec51a18968e09513cbd56e525cb994808ab272eab7",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/cn.mrs"
     },
     {
@@ -107,16 +107,16 @@
     },
     {
       "name": "CustomDirect",
-      "lines": 1753,
-      "bytes": 138396,
-      "sha256": "fc30f67ca1239c8b902b9a53f8cebc0a1d786d10759765a4078079d9a1eb81be",
+      "lines": 1756,
+      "bytes": 138637,
+      "sha256": "4ce055d6923de0298e33d6578f29e28af70ad122d47eec7f6c2ff954e45f26d0",
       "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list"
     },
     {
       "name": "DNS-IP",
-      "lines": 1723,
-      "bytes": 6904,
-      "sha256": "b7213f8bcee1e0d9c73f30f0b3d40c9150de170fba704b3b29253c466786ea81",
+      "lines": 1711,
+      "bytes": 6846,
+      "sha256": "b4bf83f067d3e680a1f52d315ee438b498d10142ba3a7d64a0aea550bca221b0",
       "url": "https://gcore.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Encrypted_DNS_IP.mrs"
     },
     {
@@ -163,9 +163,9 @@
     },
     {
       "name": "Facebook-IP",
-      "lines": 123,
-      "bytes": 540,
-      "sha256": "fa655d918ad612237015b76a260b12d203bedd27923b6f9ac32e29324747d1e3",
+      "lines": 125,
+      "bytes": 542,
+      "sha256": "13cd2ca9c399938d9f0db0a4285c625ee0d30e8d76800e7396ff24941af05669",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/facebook.mrs"
     },
     {
@@ -198,9 +198,9 @@
     },
     {
       "name": "Geo-!CN",
-      "lines": 27277,
-      "bytes": 199018,
-      "sha256": "7d7af612579ea2f2b9a0432f8b6830923a525f595d2afdb14aaa4450c7c2f66b",
+      "lines": 27279,
+      "bytes": 198943,
+      "sha256": "596975ee80fdedd9df4e38f234a4dba0ecd53822d6e0d3f9d230af2fe45266ab",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/geolocation-!cn.mrs"
     },
     {
@@ -226,9 +226,9 @@
     },
     {
       "name": "Google-IP",
-      "lines": 6681,
-      "bytes": 7722,
-      "sha256": "8b9d473cc5e96cc3b42caf011189ba29e905c1cb583ca6cf0bf2336f97f214a7",
+      "lines": 6663,
+      "bytes": 7729,
+      "sha256": "e21cf316f6b80ca670b41d52dce8eacd89c100e8da39cecde81411087055e7be",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/google.mrs"
     },
     {
@@ -429,23 +429,23 @@
     },
     {
       "name": "TikTok",
-      "lines": 123,
-      "bytes": 1528,
-      "sha256": "20652e56fd50f3dc17b8d4c27a441b761964eac70034c9e44e6fd32c33f800bf",
+      "lines": 121,
+      "bytes": 1543,
+      "sha256": "82eb81a701528b70fa22661742f2586f8f10c15b21ccd5cd5c894396df057fe3",
       "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/tiktok.mrs"
     },
     {
       "name": "Trackers",
-      "lines": 1385,
-      "bytes": 14063,
-      "sha256": "d51339e3243027be150d87f54dc7017bb6d5c454347d901728bcfee29749e70e",
+      "lines": 1387,
+      "bytes": 14173,
+      "sha256": "7f87d678b44f5827186caffc01ef533053bec3a7801c61a8e583d58593cf2958",
       "url": "https://github.com/yhlh9982/clash-rules/releases/download/tracker-rules/trackers_domain.mrs"
     },
     {
       "name": "Trackers-IP",
-      "lines": 1084,
-      "bytes": 3129,
-      "sha256": "bce2d4ac3693f4cc9672ce4f6a7a40571cdb4256bb7cb6eb57f52a27f105ecdf",
+      "lines": 1090,
+      "bytes": 3146,
+      "sha256": "b96b2b511b0eb2ad20898e57b7865df22f040808b1b4b2f8731e84c6928fa930",
       "url": "https://github.com/yhlh9982/clash-rules/releases/download/tracker-rules/trackers_ip.mrs"
     },
     {
