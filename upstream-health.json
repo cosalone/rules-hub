@@ -9,9 +9,9 @@
     },
     {
       "name": "AI-CN",
-      "lines": 131,
-      "bytes": 1277,
-      "sha256": "8705109e210801de543bfb7d5aa9e99b0a60453d65cc270ce9dfd54fa60aba4b",
+      "lines": 133,
+      "bytes": 1300,
+      "sha256": "7c92720c09360ae56c9c3093908191bfb2613afcb82a566676b9d3f3ddc66d51",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ai-cn.mrs"
     },
     {
@@ -107,9 +107,9 @@
     },
     {
       "name": "CustomDirect",
-      "lines": 1751,
-      "bytes": 138241,
-      "sha256": "5f315f140521ab35aad9f99bf943ea38b45cf796c262bae37a44858a0bba8a05",
+      "lines": 1753,
+      "bytes": 138396,
+      "sha256": "fc30f67ca1239c8b902b9a53f8cebc0a1d786d10759765a4078079d9a1eb81be",
       "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list"
     },
     {
@@ -212,9 +212,9 @@
     },
     {
       "name": "GlobalAI",
-      "lines": 239,
-      "bytes": 2560,
-      "sha256": "a64c0560eace3cf3e4bc10734e499e33e7737504d93d8d45aa402ee3adba5403",
+      "lines": 241,
+      "bytes": 2579,
+      "sha256": "48b7d01a047f07fd7db20007d8044a0dd7280e9ce915d9bebfafd7d3d1bcfc12",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ai-!cn.mrs"
     },
     {
@@ -387,9 +387,9 @@
     },
     {
       "name": "Speedtest",
-      "lines": 9687,
-      "bytes": 88392,
-      "sha256": "aa3c73fd2a6014c3023a1e477ff5b1a6524dee46f5edb897e52b79881ca2e241",
+      "lines": 9688,
+      "bytes": 88350,
+      "sha256": "c2f690d6d76f2effa030e6ccdb6b31c7c0f8b14e74cd5fca689fd6eb1e061513",
       "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/speedtest.mrs"
     },
     {
