@@ -107,16 +107,16 @@
     },
     {
       "name": "CustomDirect",
-      "lines": 1762,
-      "bytes": 139186,
-      "sha256": "5cdac56fd7104064920539b0e0fff08098122c9b9f1d7bf109b4c60cd80d8324",
+      "lines": 1764,
+      "bytes": 139341,
+      "sha256": "fa05e9bb1039987efe20cd68dcc4fcca198ff30d1bd19befc00a575e1d183aad",
       "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list"
     },
     {
       "name": "DNS-IP",
       "lines": 1713,
-      "bytes": 6846,
-      "sha256": "059cd5f5de3eda409789be71ff28028278afd2a248f97ceb86939a00a3dfa399",
+      "bytes": 6843,
+      "sha256": "7bb01a884baa695dfa51dba160cd7efcafcaf8186fae21fa512b3f75cb72dc75",
       "url": "https://gcore.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Encrypted_DNS_IP.mrs"
     },
     {
@@ -198,9 +198,9 @@
     },
     {
       "name": "Geo-!CN",
-      "lines": 26810,
-      "bytes": 194784,
-      "sha256": "4e608466229e7d9d3009b7dc963bf16db8a86810a3f564744d7e420736e4cd2a",
+      "lines": 26811,
+      "bytes": 194907,
+      "sha256": "6d65fcbc897fbc120243da6833dbbfc4a191016de5b524c11c841cedfb76d33f",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/geolocation-!cn.mrs"
     },
     {
@@ -387,9 +387,9 @@
     },
     {
       "name": "Speedtest",
-      "lines": 9691,
-      "bytes": 88387,
-      "sha256": "7600a02da28fcadc7ac073da7eb190c7d1c7ce2e8dc9aa73cac7eb8b329eee6c",
+      "lines": 9694,
+      "bytes": 88525,
+      "sha256": "c5e9c5bd80f5de83dcde7a345b6297349235b656542b35da26812b77d233bc4a",
       "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/speedtest.mrs"
     },
     {
@@ -443,9 +443,9 @@
     },
     {
       "name": "Trackers-IP",
-      "lines": 1090,
-      "bytes": 3147,
-      "sha256": "3d31f95aae81f8429fb9b6fe56f1de7d972d7357c41f031f5a4fbf94b6872314",
+      "lines": 1091,
+      "bytes": 3149,
+      "sha256": "1bc350ae82441d485084fd4245fdcf2804bb8e64c7180d7f6f41e8c3bd2543c2",
       "url": "https://github.com/yhlh9982/clash-rules/releases/download/tracker-rules/trackers_ip.mrs"
     },
     {
