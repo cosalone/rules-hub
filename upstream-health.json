@@ -2,9 +2,9 @@
   "providers": [
     {
       "name": "AI",
-      "lines": 270,
-      "bytes": 2880,
-      "sha256": "965b2c8a4e9b9ff1396b6843f05686e49c4e3c691e805dd779b7a3d3c64370c3",
+      "lines": 278,
+      "bytes": 2961,
+      "sha256": "fe450f888e9df2daf73cc5246b0540820bcc20b7f42c5d108359d00bb382f0c7",
       "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/ai.mrs"
     },
     {
@@ -107,16 +107,16 @@
     },
     {
       "name": "CustomDirect",
-      "lines": 1764,
-      "bytes": 139341,
-      "sha256": "fa05e9bb1039987efe20cd68dcc4fcca198ff30d1bd19befc00a575e1d183aad",
+      "lines": 1770,
+      "bytes": 139812,
+      "sha256": "0ad25c8f8477ef4b21b48d777bece05121e1b51dd6a88d81d9846916db95d0f7",
       "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list"
     },
     {
       "name": "DNS-IP",
-      "lines": 1713,
-      "bytes": 6843,
-      "sha256": "7bb01a884baa695dfa51dba160cd7efcafcaf8186fae21fa512b3f75cb72dc75",
+      "lines": 1716,
+      "bytes": 6867,
+      "sha256": "1948383c9d0fa7ee97114e88ddcdad11a0aa5fabeb8095a6e18488ee40557b4a",
       "url": "https://gcore.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Encrypted_DNS_IP.mrs"
     },
     {
@@ -142,9 +142,9 @@
     },
     {
       "name": "Ecommerce",
-      "lines": 1329,
-      "bytes": 11555,
-      "sha256": "cca59c1bbc6797b28a294b426a440f563d2511561eb7f9890b429141aaa7a096",
+      "lines": 1331,
+      "bytes": 11516,
+      "sha256": "64a450f4371811d42ed6ed28a992bcba4933ca9af3f1e1214bcd19418e1690f5",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ecommerce.mrs"
     },
     {
@@ -198,9 +198,9 @@
     },
     {
       "name": "Geo-!CN",
-      "lines": 26811,
-      "bytes": 194907,
-      "sha256": "6d65fcbc897fbc120243da6833dbbfc4a191016de5b524c11c841cedfb76d33f",
+      "lines": 26824,
+      "bytes": 195058,
+      "sha256": "58f98525bea5e8eec6efcada11ce12dfa2cf4d7a7918233b912dc6a6668a651f",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/geolocation-!cn.mrs"
     },
     {
@@ -212,9 +212,9 @@
     },
     {
       "name": "GlobalAI",
-      "lines": 241,
-      "bytes": 2579,
-      "sha256": "48b7d01a047f07fd7db20007d8044a0dd7280e9ce915d9bebfafd7d3d1bcfc12",
+      "lines": 249,
+      "bytes": 2634,
+      "sha256": "4172d7fd0133ac7ab400f32a8781025d4476734cadea6b50304a4da847a1bceb",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ai-!cn.mrs"
     },
     {
@@ -387,9 +387,9 @@
     },
     {
       "name": "Speedtest",
-      "lines": 9694,
-      "bytes": 88525,
-      "sha256": "c5e9c5bd80f5de83dcde7a345b6297349235b656542b35da26812b77d233bc4a",
+      "lines": 9696,
+      "bytes": 88485,
+      "sha256": "4a8f3df4eb27287327b85fd69b34b4a54067d9ffc6854663094ba7ce2a080e54",
       "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/speedtest.mrs"
     },
     {
