@@ -2,16 +2,16 @@
   "providers": [
     {
       "name": "AI",
-      "lines": 278,
-      "bytes": 2961,
-      "sha256": "fe450f888e9df2daf73cc5246b0540820bcc20b7f42c5d108359d00bb382f0c7",
+      "lines": 279,
+      "bytes": 2933,
+      "sha256": "ff5a994348ae5cb9cb90c319b9feada4e13e72a455546adb96bc28a6b74b61de",
       "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/ai.mrs"
     },
     {
       "name": "AI-CN",
-      "lines": 133,
-      "bytes": 1300,
-      "sha256": "7c92720c09360ae56c9c3093908191bfb2613afcb82a566676b9d3f3ddc66d51",
+      "lines": 140,
+      "bytes": 1339,
+      "sha256": "ffb809d2f73e4495957a0f1d8520cdd2f19dd84568fe92e7a8e457b0306cb35a",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ai-cn.mrs"
     },
     {
@@ -107,16 +107,16 @@
     },
     {
       "name": "CustomDirect",
-      "lines": 1770,
-      "bytes": 139812,
-      "sha256": "0ad25c8f8477ef4b21b48d777bece05121e1b51dd6a88d81d9846916db95d0f7",
+      "lines": 1783,
+      "bytes": 140842,
+      "sha256": "e041a3e0e578037c0690f0d2f3b2587d00eaa246ee9ce1ed24ec180eef1091ca",
       "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list"
     },
     {
       "name": "DNS-IP",
-      "lines": 1716,
-      "bytes": 6867,
-      "sha256": "1948383c9d0fa7ee97114e88ddcdad11a0aa5fabeb8095a6e18488ee40557b4a",
+      "lines": 1708,
+      "bytes": 6838,
+      "sha256": "d96b5b16eadc37d9799e4d37d0511a2c70a14da602990c8153a1119f4bedd8df",
       "url": "https://gcore.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Encrypted_DNS_IP.mrs"
     },
     {
@@ -191,16 +191,16 @@
     },
     {
       "name": "GamesGlobal",
-      "lines": 884,
-      "bytes": 8898,
-      "sha256": "510cf1044229304db8ccc0d0447232496d024016fb2707a4d1a08e644d8ed676",
+      "lines": 906,
+      "bytes": 9047,
+      "sha256": "c19cc9503613810e6f86e2e028dda24fe27dce2211e87ab6ed421ef153ad660c",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-games-!cn.mrs"
     },
     {
       "name": "Geo-!CN",
-      "lines": 26824,
-      "bytes": 195058,
-      "sha256": "58f98525bea5e8eec6efcada11ce12dfa2cf4d7a7918233b912dc6a6668a651f",
+      "lines": 26854,
+      "bytes": 195076,
+      "sha256": "627068bb1b2898704a77510dc366094d4f41b9bb695e240625e2de51e7c7174a",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/geolocation-!cn.mrs"
     },
     {
@@ -212,9 +212,9 @@
     },
     {
       "name": "GlobalAI",
-      "lines": 249,
-      "bytes": 2634,
-      "sha256": "4172d7fd0133ac7ab400f32a8781025d4476734cadea6b50304a4da847a1bceb",
+      "lines": 250,
+      "bytes": 2644,
+      "sha256": "65dc315b4e4ff919d317efee81a81b37e37d78955be4d275e25502e32e3a1a98",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ai-!cn.mrs"
     },
     {
