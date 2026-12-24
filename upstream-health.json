@@ -23,9 +23,9 @@
     },
     {
       "name": "Apple",
-      "lines": 1672,
-      "bytes": 16595,
-      "sha256": "10bda6205fb14ee11341ecd8dd0b4fc51f4b3b347b4296da3c9c5f1cafc431ef",
+      "lines": 1667,
+      "bytes": 16588,
+      "sha256": "08d074610518e2a1b5b8895de761216c0608e1101cb8527e9694f0354f670450",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/apple.mrs"
     },
     {
@@ -72,16 +72,16 @@
     },
     {
       "name": "China",
-      "lines": 110177,
-      "bytes": 532882,
-      "sha256": "0b8c7c4d9773471991dd65737fdb16f3bf1baf2512c8b764d4c235318f01b7c6",
+      "lines": 108690,
+      "bytes": 521092,
+      "sha256": "85e0713db039749e60644a20be14c02aef650b97178bde7a0625be16c324822e",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/cn.mrs"
     },
     {
       "name": "China-IP",
-      "lines": 5427,
-      "bytes": 24712,
-      "sha256": "aa4ca144d92cb78fe57d5dec51a18968e09513cbd56e525cb994808ab272eab7",
+      "lines": 5404,
+      "bytes": 24702,
+      "sha256": "4eb1cd9f0d95c3fafd0dedf9f4b8b8307b4c4a965d332ad72217f4ad2778c247",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/cn.mrs"
     },
     {
@@ -116,14 +116,14 @@
       "name": "DNS-IP",
       "lines": 1695,
       "bytes": 6786,
-      "sha256": "1511a7298b95f1fcf74b39c3f98aa2f9b8c66640c39caccecf1f6a22017dd0ea",
+      "sha256": "16cf4b139c5be5b5d904848e11528be70a83788493253025405de401e8e79b03",
       "url": "https://gcore.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Encrypted_DNS_IP.mrs"
     },
     {
       "name": "Disney",
-      "lines": 224,
-      "bytes": 2508,
-      "sha256": "6c6da49c66ab6f8d0c84a969828315199e258cf5316b91aeb8c6bd9259898577",
+      "lines": 222,
+      "bytes": 2490,
+      "sha256": "ee5a7cc293510bc47b5ad131108f3108e299be7725a4aecbc38c6d9a8729feca",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.mrs"
     },
     {
@@ -135,16 +135,16 @@
     },
     {
       "name": "EA",
-      "lines": 165,
-      "bytes": 1889,
-      "sha256": "18df07e653692e88004107df9aaccaeba3e062193f2dd3dfb876d65d570460a3",
+      "lines": 163,
+      "bytes": 1875,
+      "sha256": "13a5f80b90a0066526c99c65c226b4aad418e6eb9f18a5a47ac86c2b325ab41b",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/ea.mrs"
     },
     {
       "name": "Ecommerce",
       "lines": 1331,
       "bytes": 11516,
-      "sha256": "64a450f4371811d42ed6ed28a992bcba4933ca9af3f1e1214bcd19418e1690f5",
+      "sha256": "b013cccc9d8a05769ff3ea1988d4ce2fed9fefd863088334afda59e6110517b9",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ecommerce.mrs"
     },
     {
@@ -164,8 +164,8 @@
     {
       "name": "Facebook-IP",
       "lines": 125,
-      "bytes": 542,
-      "sha256": "13cd2ca9c399938d9f0db0a4285c625ee0d30e8d76800e7396ff24941af05669",
+      "bytes": 540,
+      "sha256": "4008086999f623d9bae54313bdb6f33b773c57227e8284517d68b1782841d9fd",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/facebook.mrs"
     },
     {
@@ -179,35 +179,35 @@
       "name": "GameDownload",
       "lines": 491,
       "bytes": 1934,
-      "sha256": "c319bbd273546703afc40419e622d08a77caaa1fc3a6c69ee88c303c1056193c",
+      "sha256": "d8fa490575d0444ec06a982fbc83ee73225c6e49c306834f5d54c713f16445a1",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-game-platforms-download.mrs"
     },
     {
       "name": "GamesCN",
-      "lines": 197,
-      "bytes": 1568,
-      "sha256": "8d00047ee6d7f668d80902e3ff4de4d0968b76faf909eaf3f47e9fa3326fcedc",
+      "lines": 312,
+      "bytes": 2562,
+      "sha256": "6c264a3c38fdb2a3819eae057ed880526feab209f0a33c15159c3e9966d0ed4d",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-games-cn.mrs"
     },
     {
       "name": "GamesGlobal",
-      "lines": 906,
-      "bytes": 9047,
-      "sha256": "c19cc9503613810e6f86e2e028dda24fe27dce2211e87ab6ed421ef153ad660c",
+      "lines": 904,
+      "bytes": 9059,
+      "sha256": "6766581e2a4c34375c845548238dd969ea44d58eaa6bac647c12e30ce328ac98",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-games-!cn.mrs"
     },
     {
       "name": "Geo-!CN",
-      "lines": 26855,
-      "bytes": 195146,
-      "sha256": "339628cda651cae927d700c6318ba11bcc170069bb5ddab396cea30538afbee1",
+      "lines": 26928,
+      "bytes": 195729,
+      "sha256": "543d264e533f473d420c832521abb278b88cde7052aca96b81b32bae5f4ae148",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/geolocation-!cn.mrs"
     },
     {
       "name": "GitHub",
-      "lines": 66,
-      "bytes": 890,
-      "sha256": "a15bd2cdd84db2ebcdca1ae3041265f90172445ebd6c07a6eb3118e5929e5fac",
+      "lines": 64,
+      "bytes": 823,
+      "sha256": "a0e1ab9018ff089483694748dba30d37a54954c855fe330d7e0965b77cb4a546",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/github.mrs"
     },
     {
@@ -219,16 +219,16 @@
     },
     {
       "name": "Google",
-      "lines": 1062,
-      "bytes": 9121,
-      "sha256": "9ce4574d0e1077a565feef3c3f33de5ab50ac686c62738b039f5849c8db8a3e3",
+      "lines": 942,
+      "bytes": 8095,
+      "sha256": "bbe551351d6cc3e134d461dc50293f636a32c843b3324d2da30745e1eda661a3",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/google.mrs"
     },
     {
       "name": "Google-IP",
-      "lines": 6663,
-      "bytes": 7729,
-      "sha256": "e21cf316f6b80ca670b41d52dce8eacd89c100e8da39cecde81411087055e7be",
+      "lines": 6698,
+      "bytes": 7682,
+      "sha256": "569edcecb6b36a621c74c6227ec4356fe7743de3e7b51500ba551db8dfe66551",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/google.mrs"
     },
     {
@@ -268,16 +268,16 @@
     },
     {
       "name": "Meta",
-      "lines": 557,
-      "bytes": 4987,
-      "sha256": "b31f078d30d488cb746296dce1e218c714861b831eccb9c315f703adbdc2a561",
+      "lines": 556,
+      "bytes": 4977,
+      "sha256": "6bd94c7c7717edcba5690e2188660c868edfcb683606559413d1c5f27f6c81cf",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/meta.mrs"
     },
     {
       "name": "Microsoft",
-      "lines": 758,
-      "bytes": 8131,
-      "sha256": "06cff380c68739a6702a2e8f63cc97821291a3817fc8a1f580dedd7dbd884ab5",
+      "lines": 713,
+      "bytes": 7469,
+      "sha256": "7bf30385a3bbe3c0f4ce73f9d9c641da1c9bbc24e090edf91d14b2556ed115fb",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/microsoft.mrs"
     },
     {
@@ -359,9 +359,9 @@
     },
     {
       "name": "PublicTracker",
-      "lines": 262,
-      "bytes": 3055,
-      "sha256": "7910fa5faa6e258b8c2ceabd56d4a1a0397bf75cecfd41517c28d817cd689dd3",
+      "lines": 269,
+      "bytes": 3159,
+      "sha256": "a289a2292192c24fd241e5b44b4f5561701390eabbc2fc15c10b3d99da5ea250",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-public-tracker.mrs"
     },
     {
@@ -373,23 +373,23 @@
     },
     {
       "name": "Scholar",
-      "lines": 466,
-      "bytes": 4825,
-      "sha256": "e3e92cf8edf363032eb3a0ae06ce6c82539457acb884969c8205cfd75dc2ce01",
+      "lines": 465,
+      "bytes": 4820,
+      "sha256": "53056bdfb05662eea395141ec6ed8d12e8f1a3f92a7ec2c54a050428d8bce009",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-scholar-!cn.mrs"
     },
     {
       "name": "SocialMedia",
-      "lines": 627,
-      "bytes": 5732,
-      "sha256": "15391fcc889380e301da6aebc08972a675d9336f06e839f654ed5de98f4ed096",
+      "lines": 625,
+      "bytes": 5696,
+      "sha256": "d2e38087b4d9a0aed20dfe3238fdd97967bb020b55b40c6d86d33b5aae212d5d",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-social-media-!cn.mrs"
     },
     {
       "name": "Speedtest",
-      "lines": 9698,
-      "bytes": 88560,
-      "sha256": "692bb7cb1d3ad4603bf3275638f9bf00ed87b7779347e15cdfd6defd679320b6",
+      "lines": 9734,
+      "bytes": 88794,
+      "sha256": "ce61791cca05ae05d6060853a3fb690a3e0e502dd26155cbdfcc461d7c179c03",
       "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/speedtest.mrs"
     },
     {
