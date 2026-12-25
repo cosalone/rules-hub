@@ -2,9 +2,9 @@
   "providers": [
     {
       "name": "AI",
-      "lines": 279,
-      "bytes": 2933,
-      "sha256": "ff5a994348ae5cb9cb90c319b9feada4e13e72a455546adb96bc28a6b74b61de",
+      "lines": 282,
+      "bytes": 2976,
+      "sha256": "91e9ea8eef8b8cdf8dabdf3a6976a89075e953fa074b607bbad14bee86ec59b9",
       "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/ai.mrs"
     },
     {
@@ -72,9 +72,9 @@
     },
     {
       "name": "China",
-      "lines": 108690,
-      "bytes": 521092,
-      "sha256": "85e0713db039749e60644a20be14c02aef650b97178bde7a0625be16c324822e",
+      "lines": 108628,
+      "bytes": 521012,
+      "sha256": "aac2c8fa47c478e1b0f269391a6da9e3a33af590030c93884b206d3d0d356006",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/cn.mrs"
     },
     {
@@ -86,9 +86,9 @@
     },
     {
       "name": "ClaudeAI",
-      "lines": 18,
-      "bytes": 714,
-      "sha256": "4c87f87d4b335de865b7110666232ded9619e22128222a4fe7ff4bea1079e0e9",
+      "lines": 46,
+      "bytes": 1895,
+      "sha256": "2a7a7743a7ff567a11e61a2b2ea3da4a02c383e953542b8e00795ecc486bb6b4",
       "url": "https://raw.githubusercontent.com/imetn/SurgeToolkit/main/Rules/claude.list"
     },
     {
@@ -100,23 +100,23 @@
     },
     {
       "name": "Crypto",
-      "lines": 247,
-      "bytes": 2432,
-      "sha256": "25bc6f467711293ef03c64f7ba9e70fd46adf215f7b4827a01545b736f67b01e",
+      "lines": 248,
+      "bytes": 2440,
+      "sha256": "8c774e96bdc82098372b21818980a2d4a181e6699a0bfb1858751652d59927a6",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-cryptocurrency.mrs"
     },
     {
       "name": "CustomDirect",
-      "lines": 1796,
-      "bytes": 141892,
-      "sha256": "f207e3437430b165b97785eb5b2a7dea6609ee5161b9f72d65bda2e33b083d1f",
+      "lines": 1801,
+      "bytes": 142234,
+      "sha256": "8331962e2eba261368a175322120aa4df5e4e7c710715f083ba2248f1422a9dc",
       "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list"
     },
     {
       "name": "DNS-IP",
-      "lines": 1695,
-      "bytes": 6786,
-      "sha256": "16cf4b139c5be5b5d904848e11528be70a83788493253025405de401e8e79b03",
+      "lines": 1692,
+      "bytes": 6782,
+      "sha256": "2e39745e1baf1ad217dd95890ceeadf942f32a23d73f0c8d55a68f27bb838aee",
       "url": "https://gcore.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Encrypted_DNS_IP.mrs"
     },
     {
@@ -198,9 +198,9 @@
     },
     {
       "name": "Geo-!CN",
-      "lines": 26928,
-      "bytes": 195729,
-      "sha256": "543d264e533f473d420c832521abb278b88cde7052aca96b81b32bae5f4ae148",
+      "lines": 26933,
+      "bytes": 195680,
+      "sha256": "d8affd635c41598451a11eedb3f195e4b1c0543e2f52ef0292c285eeeed10edf",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/geolocation-!cn.mrs"
     },
     {
@@ -212,16 +212,16 @@
     },
     {
       "name": "GlobalAI",
-      "lines": 250,
-      "bytes": 2644,
-      "sha256": "65dc315b4e4ff919d317efee81a81b37e37d78955be4d275e25502e32e3a1a98",
+      "lines": 253,
+      "bytes": 2667,
+      "sha256": "6662d741d057e97fc49cb660b886d591ecd240ab4cf681b156b9dde7aa4cfa6f",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ai-!cn.mrs"
     },
     {
       "name": "Google",
-      "lines": 942,
-      "bytes": 8095,
-      "sha256": "bbe551351d6cc3e134d461dc50293f636a32c843b3324d2da30745e1eda661a3",
+      "lines": 943,
+      "bytes": 8085,
+      "sha256": "eaa6b8200ff0517437674d15b4a85091ad468712ff468ebea8845a4a2b684180",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/google.mrs"
     },
     {
@@ -366,9 +366,9 @@
     },
     {
       "name": "Reddit",
-      "lines": 12,
-      "bytes": 206,
-      "sha256": "3c7c686ade3088c4781d8bee262c61603618db5b2be4e3e63607b591db7b4ebc",
+      "lines": 13,
+      "bytes": 218,
+      "sha256": "c0209d3e22ef0bdcf08937f7035a5e4514e5273ee419606d35e38b480eb7a568",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/reddit.mrs"
     },
     {
@@ -387,9 +387,9 @@
     },
     {
       "name": "Speedtest",
-      "lines": 9734,
-      "bytes": 88794,
-      "sha256": "ce61791cca05ae05d6060853a3fb690a3e0e502dd26155cbdfcc461d7c179c03",
+      "lines": 9735,
+      "bytes": 88824,
+      "sha256": "78a3953f10a657cbc096e2203b86a3db64bb406c3da47a1816ccbabde3f8e4a0",
       "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/speedtest.mrs"
     },
     {
