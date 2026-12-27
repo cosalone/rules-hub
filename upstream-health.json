@@ -107,16 +107,16 @@
     },
     {
       "name": "CustomDirect",
-      "lines": 1816,
-      "bytes": 143539,
-      "sha256": "ccbe96679889a841a3b956086e81fdd5326b70582536bab7f77c7c1a19924736",
+      "lines": 1821,
+      "bytes": 143967,
+      "sha256": "1053900b8b460ac353be4b72b515e721386e10c34f98070be8e6983d731ba6ab",
       "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list"
     },
     {
       "name": "DNS-IP",
-      "lines": 1689,
-      "bytes": 6775,
-      "sha256": "2b12fcd0d9de61d7e78b0bb4cdef077405a0206f24c19dde17c77493cdabd3eb",
+      "lines": 1694,
+      "bytes": 6788,
+      "sha256": "1ce7250f2f488f4200dc6b28f0594850f9c6afa8d10fb0c828ba5682c706aac4",
       "url": "https://gcore.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Encrypted_DNS_IP.mrs"
     },
     {
@@ -198,9 +198,9 @@
     },
     {
       "name": "Geo-!CN",
-      "lines": 26934,
-      "bytes": 195700,
-      "sha256": "a4e660e4ea17929f9449dd1e2f559754b00f41b13ddfe1f468ade04bc5e3a7e1",
+      "lines": 26970,
+      "bytes": 195971,
+      "sha256": "8d6056b4d5bed8c5330d02c892bd9d2a15a3f20a2679d742ce6c939a438b5fed",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/geolocation-!cn.mrs"
     },
     {
@@ -387,9 +387,9 @@
     },
     {
       "name": "Speedtest",
-      "lines": 9735,
-      "bytes": 88824,
-      "sha256": "78a3953f10a657cbc096e2203b86a3db64bb406c3da47a1816ccbabde3f8e4a0",
+      "lines": 9737,
+      "bytes": 88751,
+      "sha256": "235ac987d6afa883ab007ad9652b8904b9b9eb5f52bf79f8617184507d341e68",
       "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/speedtest.mrs"
     },
     {
