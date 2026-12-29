@@ -86,9 +86,9 @@
     },
     {
       "name": "ClaudeAI",
-      "lines": 46,
-      "bytes": 1895,
-      "sha256": "2a7a7743a7ff567a11e61a2b2ea3da4a02c383e953542b8e00795ecc486bb6b4",
+      "lines": 50,
+      "bytes": 1987,
+      "sha256": "a0e3c345319bc3cc2e5e7061608b700930dba6d3d474a9eb450f9713a0a86df5",
       "url": "https://raw.githubusercontent.com/imetn/SurgeToolkit/main/Rules/claude.list"
     },
     {
@@ -107,16 +107,16 @@
     },
     {
       "name": "CustomDirect",
-      "lines": 1821,
-      "bytes": 143967,
-      "sha256": "1053900b8b460ac353be4b72b515e721386e10c34f98070be8e6983d731ba6ab",
+      "lines": 1827,
+      "bytes": 144446,
+      "sha256": "c297693eb2ee375d8b2e4004b96c257dbc7737b3681fdb1a07ef083139b78dc7",
       "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list"
     },
     {
       "name": "DNS-IP",
-      "lines": 1694,
-      "bytes": 6788,
-      "sha256": "1ce7250f2f488f4200dc6b28f0594850f9c6afa8d10fb0c828ba5682c706aac4",
+      "lines": 1696,
+      "bytes": 6790,
+      "sha256": "ae07db843e9950043745b932b8f2d4dd1e5875f4a1b895016613e6eb3d2204c4",
       "url": "https://gcore.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Encrypted_DNS_IP.mrs"
     },
     {
@@ -436,16 +436,16 @@
     },
     {
       "name": "Trackers",
-      "lines": 1387,
-      "bytes": 14173,
-      "sha256": "7f87d678b44f5827186caffc01ef533053bec3a7801c61a8e583d58593cf2958",
+      "lines": 1389,
+      "bytes": 14188,
+      "sha256": "244d180b435d36697bd4398f954a725d59a038926f7c95d58302afb95816f5d8",
       "url": "https://github.com/yhlh9982/clash-rules/releases/download/tracker-rules/trackers_domain.mrs"
     },
     {
       "name": "Trackers-IP",
-      "lines": 1093,
-      "bytes": 3153,
-      "sha256": "1368e6edf9edc28ac07b21e2b1e7995e48cd35b735564b643a6587f130c69073",
+      "lines": 1095,
+      "bytes": 3161,
+      "sha256": "0d7cd088a6afec867bfed1a1378cf767f5463c6fcd6a6cf2e3ea4cd497273459",
       "url": "https://github.com/yhlh9982/clash-rules/releases/download/tracker-rules/trackers_ip.mrs"
     },
     {

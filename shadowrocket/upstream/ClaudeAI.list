@@ -29,6 +29,7 @@ DOMAIN-SUFFIX,us5.datadoghq.com
 DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,us.sentry.io
+DOMAIN-SUFFIX,sift.com
 DOMAIN-SUFFIX,siftscience.com
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,usefathom.com
@@ -38,6 +39,9 @@ DOMAIN-SUFFIX,hcaptcha.com
 DOMAIN,challenges.cloudflare.com
 DOMAIN-SUFFIX,withpersona.com
 DOMAIN-SUFFIX,yoti.com
+DOMAIN-SUFFIX,fpcdn.io
+DOMAIN-SUFFIX,fptls.com
+DOMAIN-SUFFIX,fpjs.io
 DOMAIN-KEYWORD,anthropic
 DOMAIN-KEYWORD,claude
 IP-CIDR,160.79.104.0/21,no-resolve

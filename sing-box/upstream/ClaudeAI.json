@@ -26,12 +26,16 @@
         "intercomassets.com",
         "intercom-messenger.com",
         "us5.datadoghq.com",
+        "sift.com",
         "siftscience.com",
         "statsigapi.net",
         "usefathom.com",
         "hcaptcha.com",
         "withpersona.com",
-        "yoti.com"
+        "yoti.com",
+        "fpcdn.io",
+        "fptls.com",
+        "fpjs.io"
       ],
       "domain": [
         "anthropic.auth0.com",
