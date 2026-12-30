@@ -2,9 +2,9 @@
   "providers": [
     {
       "name": "AI",
-      "lines": 282,
-      "bytes": 2976,
-      "sha256": "91e9ea8eef8b8cdf8dabdf3a6976a89075e953fa074b607bbad14bee86ec59b9",
+      "lines": 284,
+      "bytes": 2988,
+      "sha256": "d0fe9ff667dcdc83c3e4c528abf98f78cf7d8e36ccc720d301e18a085e7d9539",
       "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/ai.mrs"
     },
     {
@@ -23,9 +23,9 @@
     },
     {
       "name": "Apple",
-      "lines": 1667,
-      "bytes": 16588,
-      "sha256": "08d074610518e2a1b5b8895de761216c0608e1101cb8527e9694f0354f670450",
+      "lines": 1668,
+      "bytes": 16640,
+      "sha256": "be260c08b79d5cd72f153dd9d7b954eb39eb6ad8fde39e3a99a9966ae64843c8",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/apple.mrs"
     },
     {
@@ -93,9 +93,9 @@
     },
     {
       "name": "Communication",
-      "lines": 160,
-      "bytes": 1645,
-      "sha256": "602abd3a600a13200c8b10957d57fcef2ac7121c87894bfa996383b017d4a390",
+      "lines": 161,
+      "bytes": 1660,
+      "sha256": "63b209c29fc38b0bca969fe4bcf2b239102534647601cdb68ffe53a58c21cc4e",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-communication.mrs"
     },
     {
@@ -107,16 +107,16 @@
     },
     {
       "name": "CustomDirect",
-      "lines": 1827,
-      "bytes": 144446,
-      "sha256": "c297693eb2ee375d8b2e4004b96c257dbc7737b3681fdb1a07ef083139b78dc7",
+      "lines": 1830,
+      "bytes": 144685,
+      "sha256": "584f54f429c7a15df395241246a1fc6c72f75c4776cb219e0d205ffdd8ab393a",
       "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list"
     },
     {
       "name": "DNS-IP",
-      "lines": 1696,
-      "bytes": 6790,
-      "sha256": "ae07db843e9950043745b932b8f2d4dd1e5875f4a1b895016613e6eb3d2204c4",
+      "lines": 2276,
+      "bytes": 8575,
+      "sha256": "46190fda423aa15c12c2eac3f6a2f594d29df50644f621e39b8309f2e3a38788",
       "url": "https://gcore.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Encrypted_DNS_IP.mrs"
     },
     {
@@ -198,30 +198,30 @@
     },
     {
       "name": "Geo-!CN",
-      "lines": 26970,
-      "bytes": 195971,
-      "sha256": "8d6056b4d5bed8c5330d02c892bd9d2a15a3f20a2679d742ce6c939a438b5fed",
+      "lines": 26988,
+      "bytes": 196150,
+      "sha256": "ace2ef801d7275e1b46a77821b82aa725405d6627b3af17d9ebf3eae4ffbba3e",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/geolocation-!cn.mrs"
     },
     {
       "name": "GitHub",
-      "lines": 64,
-      "bytes": 823,
-      "sha256": "a0e1ab9018ff089483694748dba30d37a54954c855fe330d7e0965b77cb4a546",
+      "lines": 44,
+      "bytes": 732,
+      "sha256": "f58f50b345877f5c877067aa5e538f564fe720104ee4383caf016e04f348cce4",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/github.mrs"
     },
     {
       "name": "GlobalAI",
-      "lines": 253,
-      "bytes": 2667,
-      "sha256": "6662d741d057e97fc49cb660b886d591ecd240ab4cf681b156b9dde7aa4cfa6f",
+      "lines": 255,
+      "bytes": 2687,
+      "sha256": "8481ead219c7f5a605f7f6d108c0bd8d5bb09861c534e574f4ad8e65099d642b",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ai-!cn.mrs"
     },
     {
       "name": "Google",
-      "lines": 943,
-      "bytes": 8085,
-      "sha256": "eaa6b8200ff0517437674d15b4a85091ad468712ff468ebea8845a4a2b684180",
+      "lines": 957,
+      "bytes": 8212,
+      "sha256": "7b4aeb6a2fc020512eb7b34bd626dc231c4e9136c03d3e933ebb013299613044",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/google.mrs"
     },
     {
@@ -380,16 +380,16 @@
     },
     {
       "name": "SocialMedia",
-      "lines": 625,
-      "bytes": 5696,
-      "sha256": "d2e38087b4d9a0aed20dfe3238fdd97967bb020b55b40c6d86d33b5aae212d5d",
+      "lines": 626,
+      "bytes": 5715,
+      "sha256": "0815c42dc59f4e2d41a10e7e46893a46a89ac08c997063dadf9f1b544afa98f6",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-social-media-!cn.mrs"
     },
     {
       "name": "Speedtest",
-      "lines": 9737,
-      "bytes": 88751,
-      "sha256": "235ac987d6afa883ab007ad9652b8904b9b9eb5f52bf79f8617184507d341e68",
+      "lines": 9738,
+      "bytes": 88819,
+      "sha256": "89fc6e2474b5715b8d489c9b0c8ff35354f53d25c8e62aac8c8096dd2fa13d64",
       "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/speedtest.mrs"
     },
     {
@@ -415,9 +415,9 @@
     },
     {
       "name": "Telegram",
-      "lines": 21,
-      "bytes": 274,
-      "sha256": "ffa4d1d3e8649965e529c1c570d8add75a0d6f70aa8503ece8add841ce48c0e7",
+      "lines": 22,
+      "bytes": 289,
+      "sha256": "194293424fccfc1a7db4498e769a61ace256a8bf328b02bdd3ac6b30b643659c",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/telegram.mrs"
     },
     {
@@ -457,9 +457,9 @@
     },
     {
       "name": "Twitter",
-      "lines": 28,
-      "bytes": 360,
-      "sha256": "5a7aa8621b30aeebbb7a412fa28241afa36155d3d0b8c9522962d44ac91558ba",
+      "lines": 29,
+      "bytes": 384,
+      "sha256": "1b16f92ec16a04e93d3b538df45c3d46432d734e1692b26e4ab38aca8011a846",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/x.mrs"
     },
     {
@@ -492,9 +492,9 @@
     },
     {
       "name": "YouTube",
-      "lines": 179,
-      "bytes": 1385,
-      "sha256": "f26438652435269e553a000aea4470288f75b2364169d652c4cdaa8019c436d6",
+      "lines": 194,
+      "bytes": 1472,
+      "sha256": "a588267411d165dcea235fe52050324928e8e568c6d466785a3f549099f5114f",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/youtube.mrs"
     },
     {
