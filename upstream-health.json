@@ -72,9 +72,9 @@
     },
     {
       "name": "China",
-      "lines": 108643,
-      "bytes": 520795,
-      "sha256": "7e5f19e98b0d69de9b17c5df8d5e5bd3234da2504b0992864e3d629c9f3f63d6",
+      "lines": 108690,
+      "bytes": 521140,
+      "sha256": "f89e788db2b70aedd411d80bfffab3010aeb1599c0df102889728a1f76907e93",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/cn.mrs"
     },
     {
@@ -107,16 +107,16 @@
     },
     {
       "name": "CustomDirect",
-      "lines": 1846,
-      "bytes": 145980,
-      "sha256": "0c83bac2433edfe9071f2ad57346b98a8feacba18f876502f4e9dbcf994677ad",
+      "lines": 1849,
+      "bytes": 146217,
+      "sha256": "57bf770052d774fe917960a0d20852f11481200dcd5fcea434b36fb663347874",
       "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list"
     },
     {
       "name": "DNS-IP",
-      "lines": 2275,
-      "bytes": 8568,
-      "sha256": "0cb8b501aa24feaf6d6a0d8e90349107aafffb09860df4e19cb5bc7466f3543a",
+      "lines": 2277,
+      "bytes": 8582,
+      "sha256": "c88f60e83d29991714a1ad7c2e3a6b60e0d2055e4b1b1b3bcfc9c908286ddb7e",
       "url": "https://gcore.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Encrypted_DNS_IP.mrs"
     },
     {
@@ -184,9 +184,9 @@
     },
     {
       "name": "GamesCN",
-      "lines": 312,
-      "bytes": 2562,
-      "sha256": "6c264a3c38fdb2a3819eae057ed880526feab209f0a33c15159c3e9966d0ed4d",
+      "lines": 314,
+      "bytes": 2587,
+      "sha256": "5b93e0956f38f2a0898cad728e3567a4c828a00d69532aba84de2e76d54ec36b",
       "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-games-cn.mrs"
     },
     {
@@ -387,9 +387,9 @@
     },
     {
       "name": "Speedtest",
-      "lines": 9741,
-      "bytes": 88832,
-      "sha256": "e1606d123112b461d1b39632deb77e1264be195de5da8e761550d37af64ea880",
+      "lines": 9744,
+      "bytes": 88979,
+      "sha256": "422ddf4f45d02e0b65ef212a0b83c3f62111a7695cc08519c210eaf94f13b735",
       "url": "https://github.com/QuixoticHeart/rule-set/raw/refs/heads/ruleset/meta/domain/speedtest.mrs"
     },
     {
@@ -436,9 +436,9 @@
     },
     {
       "name": "Trackers",
-      "lines": 1392,
-      "bytes": 14210,
-      "sha256": "6147569c2a61a8482fc1c6148ec11a72b1832c1d9dbca8915e26b80cd7185007",
+      "lines": 1394,
+      "bytes": 14238,
+      "sha256": "a10f3fcf6d732b7a7f28300bbcdea36565d15ac015a11f6fc51ab561046383b8",
       "url": "https://github.com/yhlh9982/clash-rules/releases/download/tracker-rules/trackers_domain.mrs"
     },
     {
